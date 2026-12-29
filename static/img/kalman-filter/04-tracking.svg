@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 475" width="940" height="475" role="img" aria-labelledby="kftracking-t kftracking-d">
+<title id="kftracking-t">五拍平均什么时候会落后？</title>
+<desc id="kftracking-d">左图在第 650 至 669 拍比较缓慢变化时的距离，右图在第 40 至 58 拍比较快速远离基站时的距离。五拍平均在缓慢变化时误差更小，远离时会落后。</desc>
+<defs>
+
+</defs>
+<g font-family="Segoe UI, Microsoft YaHei, PingFang SC, sans-serif">
+<rect x="1.00" y="1.00" width="938.00" height="473.00" rx="16" fill="#f7fafc" stroke="#cfdede" stroke-width="1.2"/>
+<text x="23.00" y="38.00" fill="#152f40" font-size="25" text-anchor="start" font-weight="700">五拍平均什么时候会落后？</text>
+<text x="916.00" y="36.00" fill="#516c79" font-size="16" text-anchor="end">两个片段均来自同一趟测距  ·  纵轴为距离（cm）</text>
+<line x1="86.00" y1="74.00" x2="115.00" y2="74.00" stroke="#152f40" stroke-width="3.2" stroke-linecap="round" stroke-dasharray="6 4"/>
+<text x="124.00" y="79.00" fill="#152f40" font-size="16" text-anchor="start" font-weight="600">光学参考</text>
+<circle cx="302.00" cy="74.00" r="4.40" fill="white" stroke="#b65122" stroke-width="2.4"/>
+<text x="326.00" y="79.00" fill="#b65122" font-size="16" text-anchor="start" font-weight="600">校正观测</text>
+<line x1="503.00" y1="74.00" x2="532.00" y2="74.00" stroke="#7652a4" stroke-width="3.2" stroke-linecap="round"/>
+<text x="541.00" y="79.00" fill="#7652a4" font-size="16" text-anchor="start" font-weight="600">五拍均值</text>
+<line x1="712.00" y1="74.00" x2="741.00" y2="74.00" stroke="#006d57" stroke-width="3.2" stroke-linecap="round"/>
+<text x="750.00" y="79.00" fill="#006d57" font-size="16" text-anchor="start" font-weight="600">普通卡尔曼滤波</text>
+<rect x="22.00" y="100.00" width="442.00" height="353.00" rx="12" fill="#fff" stroke="#cfdede" stroke-width="1.2"/>
+<text x="42.00" y="136.00" fill="#152f40" font-size="20" text-anchor="start" font-weight="700">① 距离缓慢变化</text>
+<line x1="81.00" y1="335.33" x2="435.00" y2="335.33" stroke="#dce8e8" stroke-width="1.1" stroke-linecap="round"/>
+<text x="71.00" y="340.33" fill="#516c79" font-size="15" text-anchor="end" font-weight="450">414</text>
+<line x1="81.00" y1="302.83" x2="435.00" y2="302.83" stroke="#dce8e8" stroke-width="1.1" stroke-linecap="round"/>
+<text x="71.00" y="307.83" fill="#516c79" font-size="15" text-anchor="end" font-weight="450">417</text>
+<line x1="81.00" y1="270.33" x2="435.00" y2="270.33" stroke="#dce8e8" stroke-width="1.1" stroke-linecap="round"/>
+<text x="71.00" y="275.33" fill="#516c79" font-size="15" text-anchor="end" font-weight="450">420</text>
+<line x1="81.00" y1="237.83" x2="435.00" y2="237.83" stroke="#dce8e8" stroke-width="1.1" stroke-linecap="round"/>
+<text x="71.00" y="242.83" fill="#516c79" font-size="15" text-anchor="end" font-weight="450">423</text>
+<line x1="81.00" y1="205.33" x2="435.00" y2="205.33" stroke="#dce8e8" stroke-width="1.1" stroke-linecap="round"/>
+<text x="71.00" y="210.33" fill="#516c79" font-size="15" text-anchor="end" font-weight="450">426</text>
+<line x1="81.00" y1="172.83" x2="435.00" y2="172.83" stroke="#dce8e8" stroke-width="1.1" stroke-linecap="round"/>
+<text x="71.00" y="177.83" fill="#516c79" font-size="15" text-anchor="end" font-weight="450">429</text>
+<line x1="81.00" y1="357.00" x2="81.00" y2="362.00" stroke="#bdd0d8" stroke-width="1.5" stroke-linecap="round"/>
+<text x="81.00" y="381.00" fill="#516c79" font-size="15" text-anchor="middle" font-weight="450">650</text>
+<line x1="174.16" y1="357.00" x2="174.16" y2="362.00" stroke="#bdd0d8" stroke-width="1.5" stroke-linecap="round"/>
+<text x="174.16" y="381.00" fill="#516c79" font-size="15" text-anchor="middle" font-weight="450">655</text>
+<line x1="267.32" y1="357.00" x2="267.32" y2="362.00" stroke="#bdd0d8" stroke-width="1.5" stroke-linecap="round"/>
+<text x="267.32" y="381.00" fill="#516c79" font-size="15" text-anchor="middle" font-weight="450">660</text>
+<line x1="360.47" y1="357.00" x2="360.47" y2="362.00" stroke="#bdd0d8" stroke-width="1.5" stroke-linecap="round"/>
+<text x="360.47" y="381.00" fill="#516c79" font-size="15" text-anchor="middle" font-weight="450">665</text>
+<line x1="435.00" y1="357.00" x2="435.00" y2="362.00" stroke="#bdd0d8" stroke-width="1.5" stroke-linecap="round"/>
+<text x="435.00" y="381.00" fill="#516c79" font-size="15" text-anchor="middle" font-weight="450">669</text>
+<line x1="81.00" y1="162.00" x2="81.00" y2="357.00" stroke="#bdd0d8" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="81.00" y1="357.00" x2="435.00" y2="357.00" stroke="#bdd0d8" stroke-width="1.4" stroke-linecap="round"/>
+<polyline points="81.00,259.99 99.63,260.98 118.26,263.12 136.89,266.94 155.53,271.41 174.16,270.91 192.79,269.28 211.42,268.05 230.05,265.70 248.68,258.29 267.32,248.73 285.95,239.79 304.58,232.67 323.21,229.77 341.84,232.05 360.47,238.19 379.11,243.55 397.74,245.45 416.37,244.10 435.00,241.30" fill="none" stroke="#152f40" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 5"/>
+<polyline points="81.00,266.00 99.63,266.00 118.26,279.00 136.89,276.83 155.53,281.17 174.16,279.00 192.79,298.50 211.42,279.00 230.05,263.83 248.68,255.17 267.32,250.83 285.95,233.50 304.58,233.50 323.21,240.00 341.84,233.50 360.47,237.83 379.11,240.00 397.74,235.67 416.37,231.33 435.00,231.33" fill="none" stroke="#7652a4" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="81.00,263.99 99.63,250.59 118.26,279.12 136.89,290.18 155.53,286.57 174.16,279.06 192.79,296.09 211.42,278.06 230.05,259.40 248.68,244.87 267.32,238.04 285.95,233.65 304.58,231.18 323.21,237.93 341.84,220.57 360.47,230.78 379.11,235.71 397.74,228.20 416.37,230.23 435.00,216.54" fill="none" stroke="#006d57" stroke-width="3.1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="81.00" cy="270.33" r="3.65" fill="#fff" stroke="#b65122" stroke-width="2"/>
+<circle cx="99.63" cy="227.00" r="3.65" fill="#fff" stroke="#b65122" stroke-width="2"/>
+<circle cx="118.26" cy="335.33" r="3.65" fill="#fff" stroke="#b65122" stroke-width="2"/>
+<circle cx="136.89" cy="302.83" r="3.65" fill="#fff" stroke="#b65122" stroke-width="2"/>
+<circle cx="155.53" cy="270.33" r="3.65" fill="#fff" stroke="#b65122" stroke-width="2"/>
+<circle cx="174.16" cy="259.50" r="3.65" fill="#fff" stroke="#b65122" stroke-width="2"/>
+<circle cx="192.79" cy="324.50" r="3.65" fill="#fff" stroke="#b65122" stroke-width="2"/>
+<circle cx="211.42" cy="237.83" r="3.65" fill="#fff" stroke="#b65122" stroke-width="2"/>
+<circle cx="230.05" cy="227.00" r="3.65" fill="#fff" stroke="#b65122" stroke-width="2"/>
+<circle cx="248.68" cy="227.00" r="3.65" fill="#fff" stroke="#b65122" stroke-width="2"/>
+<circle cx="267.32" cy="237.83" r="3.65" fill="#fff" stroke="#b65122" stroke-width="2"/>
+<circle cx="285.95" cy="237.83" r="3.65" fill="#fff" stroke="#b65122" stroke-width="2"/>
+<circle cx="304.58" cy="237.83" r="3.65" fill="#fff" stroke="#b65122" stroke-width="2"/>
+<circle cx="323.21" cy="259.50" r="3.65" fill="#fff" stroke="#b65122" stroke-width="2"/>
+<circle cx="341.84" cy="194.50" r="3.65" fill="#fff" stroke="#b65122" stroke-width="2"/>
+<circle cx="360.47" cy="259.50" r="3.65" fill="#fff" stroke="#b65122" stroke-width="2"/>
+<circle cx="379.11" cy="248.67" r="3.65" fill="#fff" stroke="#b65122" stroke-width="2"/>
+<circle cx="397.74" cy="216.17" r="3.65" fill="#fff" stroke="#b65122" stroke-width="2"/>
+<circle cx="416.37" cy="237.83" r="3.65" fill="#fff" stroke="#b65122" stroke-width="2"/>
+<circle cx="435.00" cy="194.50" r="3.65" fill="#fff" stroke="#b65122" stroke-width="2"/>
+<text x="258.00" y="407.00" fill="#516c79" font-size="15" text-anchor="middle" font-weight="500">拍号 k</text>
+<text x="243.00" y="436.00" fill="#7652a4" font-size="17.5" text-anchor="middle" font-weight="650">五拍均值的误差更小</text>
+<rect x="476.00" y="100.00" width="442.00" height="353.00" rx="12" fill="#fff" stroke="#cfdede" stroke-width="1.2"/>
+<text x="496.00" y="136.00" fill="#152f40" font-size="20" text-anchor="start" font-weight="700">② 标签快速远离基站</text>
+<line x1="535.00" y1="339.27" x2="889.00" y2="339.27" stroke="#dce8e8" stroke-width="1.1" stroke-linecap="round"/>
+<text x="525.00" y="344.27" fill="#516c79" font-size="15" text-anchor="end" font-weight="450">340</text>
+<line x1="535.00" y1="303.82" x2="889.00" y2="303.82" stroke="#dce8e8" stroke-width="1.1" stroke-linecap="round"/>
+<text x="525.00" y="308.82" fill="#516c79" font-size="15" text-anchor="end" font-weight="450">360</text>
+<line x1="535.00" y1="268.36" x2="889.00" y2="268.36" stroke="#dce8e8" stroke-width="1.1" stroke-linecap="round"/>
+<text x="525.00" y="273.36" fill="#516c79" font-size="15" text-anchor="end" font-weight="450">380</text>
+<line x1="535.00" y1="232.91" x2="889.00" y2="232.91" stroke="#dce8e8" stroke-width="1.1" stroke-linecap="round"/>
+<text x="525.00" y="237.91" fill="#516c79" font-size="15" text-anchor="end" font-weight="450">400</text>
+<line x1="535.00" y1="197.45" x2="889.00" y2="197.45" stroke="#dce8e8" stroke-width="1.1" stroke-linecap="round"/>
+<text x="525.00" y="202.45" fill="#516c79" font-size="15" text-anchor="end" font-weight="450">420</text>
+<line x1="535.00" y1="162.00" x2="889.00" y2="162.00" stroke="#dce8e8" stroke-width="1.1" stroke-linecap="round"/>
+<text x="525.00" y="167.00" fill="#516c79" font-size="15" text-anchor="end" font-weight="450">440</text>
+<line x1="535.00" y1="357.00" x2="535.00" y2="362.00" stroke="#bdd0d8" stroke-width="1.5" stroke-linecap="round"/>
+<text x="535.00" y="381.00" fill="#516c79" font-size="15" text-anchor="middle" font-weight="450">40</text>
+<line x1="594.00" y1="357.00" x2="594.00" y2="362.00" stroke="#bdd0d8" stroke-width="1.5" stroke-linecap="round"/>
+<text x="594.00" y="381.00" fill="#516c79" font-size="15" text-anchor="middle" font-weight="450">43</text>
+<line x1="653.00" y1="357.00" x2="653.00" y2="362.00" stroke="#bdd0d8" stroke-width="1.5" stroke-linecap="round"/>
+<text x="653.00" y="381.00" fill="#516c79" font-size="15" text-anchor="middle" font-weight="450">46</text>
+<line x1="712.00" y1="357.00" x2="712.00" y2="362.00" stroke="#bdd0d8" stroke-width="1.5" stroke-linecap="round"/>
+<text x="712.00" y="381.00" fill="#516c79" font-size="15" text-anchor="middle" font-weight="450">49</text>
+<line x1="771.00" y1="357.00" x2="771.00" y2="362.00" stroke="#bdd0d8" stroke-width="1.5" stroke-linecap="round"/>
+<text x="771.00" y="381.00" fill="#516c79" font-size="15" text-anchor="middle" font-weight="450">52</text>
+<line x1="830.00" y1="357.00" x2="830.00" y2="362.00" stroke="#bdd0d8" stroke-width="1.5" stroke-linecap="round"/>
+<text x="830.00" y="381.00" fill="#516c79" font-size="15" text-anchor="middle" font-weight="450">55</text>
+<line x1="889.00" y1="357.00" x2="889.00" y2="362.00" stroke="#bdd0d8" stroke-width="1.5" stroke-linecap="round"/>
+<text x="889.00" y="381.00" fill="#516c79" font-size="15" text-anchor="middle" font-weight="450">58</text>
+<line x1="535.00" y1="162.00" x2="535.00" y2="357.00" stroke="#bdd0d8" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="535.00" y1="357.00" x2="889.00" y2="357.00" stroke="#bdd0d8" stroke-width="1.4" stroke-linecap="round"/>
+<polyline points="535.00,328.18 554.67,324.54 574.33,320.14 594.00,315.06 613.67,309.24 633.33,303.10 653.00,296.43 672.67,289.13 692.33,281.39 712.00,273.24 731.67,264.09 751.33,254.56 771.00,244.34 790.67,233.27 810.33,221.73 830.00,210.84 849.67,201.10 869.33,191.86 889.00,182.46" fill="none" stroke="#152f40" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 5"/>
+<polyline points="535.00,330.05 554.67,333.25 574.33,328.99 594.00,325.09 613.67,318.35 633.33,314.81 653.00,307.36 672.67,301.34 692.33,294.25 712.00,287.86 731.67,279.35 751.33,270.49 771.00,263.75 790.67,254.54 810.33,243.55 830.00,233.62 849.67,222.63 869.33,212.35 889.00,201.71" fill="none" stroke="#7652a4" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="535.00,330.59 554.67,331.01 574.33,323.11 594.00,318.41 613.67,311.90 633.33,308.51 653.00,301.93 672.67,291.55 692.33,283.41 712.00,275.93 731.67,268.41 751.33,258.35 771.00,249.52 790.67,238.57 810.33,226.00 830.00,216.74 849.67,203.81 869.33,194.39 889.00,182.72" fill="none" stroke="#006d57" stroke-width="3.1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="535.00" cy="326.86" r="3.65" fill="#fff" stroke="#b65122" stroke-width="2"/>
+<circle cx="554.67" cy="333.95" r="3.65" fill="#fff" stroke="#b65122" stroke-width="2"/>
+<circle cx="574.33" cy="310.91" r="3.65" fill="#fff" stroke="#b65122" stroke-width="2"/>
+<circle cx="594.00" cy="314.45" r="3.65" fill="#fff" stroke="#b65122" stroke-width="2"/>
+<circle cx="613.67" cy="305.59" r="3.65" fill="#fff" stroke="#b65122" stroke-width="2"/>
+<circle cx="633.33" cy="309.14" r="3.65" fill="#fff" stroke="#b65122" stroke-width="2"/>
+<circle cx="653.00" cy="296.73" r="3.65" fill="#fff" stroke="#b65122" stroke-width="2"/>
+<circle cx="672.67" cy="280.77" r="3.65" fill="#fff" stroke="#b65122" stroke-width="2"/>
+<circle cx="692.33" cy="279.00" r="3.65" fill="#fff" stroke="#b65122" stroke-width="2"/>
+<circle cx="712.00" cy="273.68" r="3.65" fill="#fff" stroke="#b65122" stroke-width="2"/>
+<circle cx="731.67" cy="266.59" r="3.65" fill="#fff" stroke="#b65122" stroke-width="2"/>
+<circle cx="751.33" cy="252.41" r="3.65" fill="#fff" stroke="#b65122" stroke-width="2"/>
+<circle cx="771.00" cy="247.09" r="3.65" fill="#fff" stroke="#b65122" stroke-width="2"/>
+<circle cx="790.67" cy="232.91" r="3.65" fill="#fff" stroke="#b65122" stroke-width="2"/>
+<circle cx="810.33" cy="218.73" r="3.65" fill="#fff" stroke="#b65122" stroke-width="2"/>
+<circle cx="830.00" cy="216.95" r="3.65" fill="#fff" stroke="#b65122" stroke-width="2"/>
+<circle cx="849.67" cy="197.45" r="3.65" fill="#fff" stroke="#b65122" stroke-width="2"/>
+<circle cx="869.33" cy="195.68" r="3.65" fill="#fff" stroke="#b65122" stroke-width="2"/>
+<circle cx="889.00" cy="179.73" r="3.65" fill="#fff" stroke="#b65122" stroke-width="2"/>
+<text x="712.00" y="407.00" fill="#516c79" font-size="15" text-anchor="middle" font-weight="500">拍号 k</text>
+<text x="697.00" y="436.00" fill="#006d57" font-size="17.5" text-anchor="middle" font-weight="650">五拍均值总被之前的读数拉低</text>
+</g>
+</svg>

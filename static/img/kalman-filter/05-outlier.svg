@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 451" width="940" height="451" role="img" aria-labelledby="kfoutlier-t kfoutlier-d">
+<title id="kfoutlier-t">同一个跳点，更新还是跳过？</title>
+<desc id="kfoutlier-d">普通滤波照收了约 36% 的差值。门控版在观测更新前检查差值，保留本拍预测。两种处理在第 59 拍相差约 55 厘米。</desc>
+<defs>
+  <marker id="kfoutlier-arr-456270-5" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 1 L 9 5 L 0 9 z" fill="#456270"/></marker>
+  <marker id="kfoutlier-arr-456270-4_6" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.6" markerHeight="4.6" orient="auto-start-reverse"><path d="M 0 1 L 9 5 L 0 9 z" fill="#456270"/></marker>
+</defs>
+<g font-family="Segoe UI, Microsoft YaHei, PingFang SC, sans-serif">
+<rect x="1.00" y="1.00" width="938.00" height="449.00" rx="16" fill="#f7fafc" stroke="#cfdede" stroke-width="1.2"/>
+<text x="23.00" y="38.00" fill="#152f40" font-size="25" text-anchor="start" font-weight="700">同一个跳点，更新还是跳过？</text>
+<text x="916.00" y="36.00" fill="#516c79" font-size="16" text-anchor="end">第 59 拍  ·  校正后的测距为 281 cm</text>
+<rect x="22.00" y="58.00" width="394.00" height="371.00" rx="12" fill="#fff" stroke="#cfdede" stroke-width="1.2"/>
+<rect x="430.00" y="58.00" width="488.00" height="371.00" rx="12" fill="#fff" stroke="#cfdede" stroke-width="1.2"/>
+<text x="42.00" y="94.00" fill="#152f40" font-size="20" text-anchor="start" font-weight="700">① 差了 30.6 个标准差</text>
+<rect x="44.00" y="115.00" width="350.00" height="49.00" rx="8" fill="#fceee8" stroke="#e2a58c" stroke-width="1.15"/>
+<text x="219.00" y="145.28" fill="#b65122" font-size="17.5" text-anchor="middle" font-weight="650">新息  281 − 434.16 = −153.16 cm</text>
+<line x1="84.00" y1="165.00" x2="84.00" y2="190.00" stroke="#456270" stroke-width="1.9" stroke-linecap="round" marker-end="url(#kfoutlier-arr-456270-5)"/>
+<line x1="63.00" y1="165.00" x2="63.00" y2="176.00" stroke="#456270" stroke-width="0" stroke-linecap="round" opacity="0"/>
+<path d="M 378 165 V 190 H 403 V 354 H 395" fill="none" stroke="#456270" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#kfoutlier-arr-456270-4_6)"/>
+<rect x="44.00" y="194.00" width="350.00" height="88.00" rx="9" fill="#eef4fc" stroke="#9ebae0" stroke-width="1.2"/>
+<text x="60.00" y="223.00" fill="#2957a4" font-size="18" text-anchor="start" font-weight="700">普通 KF</text>
+<text x="378.00" y="223.00" fill="#2957a4" font-size="17" text-anchor="end" font-weight="600">采纳约 36%</text>
+<text x="219.00" y="261.00" fill="#2957a4" font-size="20" text-anchor="middle" font-weight="700">434.16 − 55.14 = 379.02 cm</text>
+<rect x="44.00" y="305.00" width="350.00" height="99.00" rx="9" fill="#e9f5ef" stroke="#8ec2b2" stroke-width="1.2"/>
+<text x="60.00" y="334.00" fill="#006d57" font-size="18" text-anchor="start" font-weight="700">KF 加门控</text>
+<text x="378.00" y="334.00" fill="#006d57" font-size="17" text-anchor="end" font-weight="600">差值超过 20 cm</text>
+<text x="219.00" y="375.00" fill="#006d57" font-size="19.5" text-anchor="middle" font-weight="700">跳过更新，保留 434.16 cm</text>
+<text x="450.00" y="94.00" fill="#152f40" font-size="20" text-anchor="start" font-weight="700">② 看后面几拍要多久才能追上</text>
+<line x1="462.00" y1="127.00" x2="491.00" y2="127.00" stroke="#152f40" stroke-width="3.2" stroke-linecap="round" stroke-dasharray="6 5"/>
+<text x="500.00" y="132.00" fill="#152f40" font-size="16" text-anchor="start" font-weight="600">光学参考</text>
+<line x1="613.00" y1="127.00" x2="642.00" y2="127.00" stroke="#2957a4" stroke-width="3.2" stroke-linecap="round"/>
+<text x="651.00" y="132.00" fill="#2957a4" font-size="16" text-anchor="start" font-weight="600">普通 KF</text>
+<line x1="751.00" y1="127.00" x2="780.00" y2="127.00" stroke="#006d57" stroke-width="3.2" stroke-linecap="round"/>
+<text x="789.00" y="132.00" fill="#006d57" font-size="16" text-anchor="start" font-weight="600">KF 加门控</text>
+<line x1="492.00" y1="342.83" x2="889.00" y2="342.83" stroke="#dce8e8" stroke-width="1.1" stroke-linecap="round"/>
+<text x="482.00" y="347.83" fill="#516c79" font-size="15" text-anchor="end" font-weight="450">380</text>
+<line x1="492.00" y1="310.50" x2="889.00" y2="310.50" stroke="#dce8e8" stroke-width="1.1" stroke-linecap="round"/>
+<text x="482.00" y="315.50" fill="#516c79" font-size="15" text-anchor="end" font-weight="450">400</text>
+<line x1="492.00" y1="278.17" x2="889.00" y2="278.17" stroke="#dce8e8" stroke-width="1.1" stroke-linecap="round"/>
+<text x="482.00" y="283.17" fill="#516c79" font-size="15" text-anchor="end" font-weight="450">420</text>
+<line x1="492.00" y1="245.83" x2="889.00" y2="245.83" stroke="#dce8e8" stroke-width="1.1" stroke-linecap="round"/>
+<text x="482.00" y="250.83" fill="#516c79" font-size="15" text-anchor="end" font-weight="450">440</text>
+<line x1="492.00" y1="213.50" x2="889.00" y2="213.50" stroke="#dce8e8" stroke-width="1.1" stroke-linecap="round"/>
+<text x="482.00" y="218.50" fill="#516c79" font-size="15" text-anchor="end" font-weight="450">460</text>
+<line x1="492.00" y1="181.17" x2="889.00" y2="181.17" stroke="#dce8e8" stroke-width="1.1" stroke-linecap="round"/>
+<text x="482.00" y="186.17" fill="#516c79" font-size="15" text-anchor="end" font-weight="450">480</text>
+<line x1="492.00" y1="359.00" x2="492.00" y2="364.00" stroke="#bdd0d8" stroke-width="1.5" stroke-linecap="round"/>
+<text x="492.00" y="383.00" fill="#516c79" font-size="15" text-anchor="middle" font-weight="450">56</text>
+<line x1="564.18" y1="359.00" x2="564.18" y2="364.00" stroke="#bdd0d8" stroke-width="1.5" stroke-linecap="round"/>
+<text x="564.18" y="383.00" fill="#516c79" font-size="15" text-anchor="middle" font-weight="450">58</text>
+<line x1="600.27" y1="359.00" x2="600.27" y2="364.00" stroke="#bdd0d8" stroke-width="1.5" stroke-linecap="round"/>
+<text x="600.27" y="383.00" fill="#516c79" font-size="15" text-anchor="middle" font-weight="450">59</text>
+<line x1="672.45" y1="359.00" x2="672.45" y2="364.00" stroke="#bdd0d8" stroke-width="1.5" stroke-linecap="round"/>
+<text x="672.45" y="383.00" fill="#516c79" font-size="15" text-anchor="middle" font-weight="450">61</text>
+<line x1="744.64" y1="359.00" x2="744.64" y2="364.00" stroke="#bdd0d8" stroke-width="1.5" stroke-linecap="round"/>
+<text x="744.64" y="383.00" fill="#516c79" font-size="15" text-anchor="middle" font-weight="450">63</text>
+<line x1="816.82" y1="359.00" x2="816.82" y2="364.00" stroke="#bdd0d8" stroke-width="1.5" stroke-linecap="round"/>
+<text x="816.82" y="383.00" fill="#516c79" font-size="15" text-anchor="middle" font-weight="450">65</text>
+<line x1="889.00" y1="359.00" x2="889.00" y2="364.00" stroke="#bdd0d8" stroke-width="1.5" stroke-linecap="round"/>
+<text x="889.00" y="383.00" fill="#516c79" font-size="15" text-anchor="middle" font-weight="450">67</text>
+<line x1="492.00" y1="165.00" x2="492.00" y2="359.00" stroke="#bdd0d8" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="492.00" y1="359.00" x2="889.00" y2="359.00" stroke="#bdd0d8" stroke-width="1.4" stroke-linecap="round"/>
+<text x="452.00" y="165.00" fill="#516c79" font-size="15" text-anchor="start" font-weight="500">cm</text>
+<line x1="600.27" y1="165.00" x2="600.27" y2="359.00" stroke="#bdd0d8" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="4 4"/>
+<polyline points="492.00,281.50 528.09,273.06 564.18,264.49 600.27,255.43 636.36,245.89 672.45,236.95 708.55,228.23 744.64,219.64 780.73,210.27 816.82,200.99 852.91,191.79 889.00,182.47" fill="none" stroke="#152f40" stroke-width="2.9" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 5"/>
+<polyline points="492.00,283.96 528.09,275.37 564.18,264.73 600.27,344.41 636.36,312.64 672.45,289.81 708.55,268.32 744.64,245.72 780.73,225.70 816.82,212.23 852.91,198.35 889.00,183.56" fill="none" stroke="#2957a4" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="600.27" cy="344.41" r="5.00" fill="#2957a4" stroke="#fff" stroke-width="1.3"/>
+<polyline points="492.00,283.96 528.09,275.37 564.18,264.73 600.27,255.27 636.36,242.08 672.45,238.28 708.55,232.60 744.64,222.73 780.73,212.74 816.82,206.75 852.91,198.08 889.00,186.65" fill="none" stroke="#006d57" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="600.27" cy="255.27" r="5.00" fill="#006d57" stroke="#fff" stroke-width="1.3"/>
+<text x="592.27" y="237.27" fill="#006d57" font-size="17" text-anchor="middle" font-weight="700">434.16</text>
+<text x="614.27" y="350.41" fill="#2957a4" font-size="17" text-anchor="start" font-weight="700">379.02</text>
+<text x="695.00" y="410.00" fill="#516c79" font-size="16" text-anchor="middle" font-weight="500">拍号 k</text>
+</g>
+</svg>
