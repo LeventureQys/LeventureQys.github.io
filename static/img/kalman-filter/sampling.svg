@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 637" width="800" height="637" role="img" aria-labelledby="uwbtime-t uwbtime-d">
+<title id="uwbtime-t">一条记录既有编号，也有时间</title>
+<desc id="uwbtime-d">上方放大从第 1 条到第 54 条的编号对应关系。下方横轴为时间，5.320 秒的编号 53 对应 393 厘米，5.917 秒的编号 59 对应 274 厘米。</desc>
+<defs>
+
+</defs>
+<g font-family="Segoe UI, Microsoft YaHei, PingFang SC, sans-serif">
+<rect x="1.00" y="1.00" width="798.00" height="635.00" rx="16" fill="#f7faf9" stroke="#cfdede" stroke-width="1.5"/>
+<text x="26.00" y="44.00" fill="#152f40" font-size="28" text-anchor="start" font-weight="700">一条记录既有编号，也有时间</text>
+<rect x="20.00" y="67.00" width="760.00" height="181.00" rx="12" fill="#fff" stroke="#cfdede" stroke-width="1.2"/>
+<rect x="553.00" y="76.00" width="100.00" height="162.00" rx="10" fill="#eef4fc" stroke="#9ebae0" stroke-width="1.5"/>
+<text x="37.00" y="111.00" fill="#456270" font-size="20" text-anchor="start" font-weight="600">记录顺序</text>
+<text x="37.00" y="169.00" fill="#456270" font-size="20" text-anchor="start" font-weight="600">编号 k</text>
+<text x="37.00" y="222.00" fill="#456270" font-size="20" text-anchor="start" font-weight="600">时间（秒）</text>
+<line x1="154.00" y1="161.00" x2="389.00" y2="161.00" stroke="#bdd0d8" stroke-width="2" stroke-linecap="round"/>
+<line x1="481.00" y1="161.00" x2="728.00" y2="161.00" stroke="#bdd0d8" stroke-width="2" stroke-linecap="round"/>
+<text x="168.00" y="111.00" fill="#152f40" font-size="19" text-anchor="middle" font-weight="500">第 1 条</text>
+<circle cx="168.00" cy="161.00" r="22.00" fill="#fff" stroke="#bdd0d8" stroke-width="2"/>
+<text x="168.00" y="169.00" fill="#152f40" font-size="21" text-anchor="middle" font-weight="700">0</text>
+<text x="168.00" y="222.00" fill="#152f40" font-size="20" text-anchor="middle" font-weight="450">0.021</text>
+<text x="268.00" y="111.00" fill="#152f40" font-size="19" text-anchor="middle" font-weight="500">第 2 条</text>
+<circle cx="268.00" cy="161.00" r="22.00" fill="#fff" stroke="#bdd0d8" stroke-width="2"/>
+<text x="268.00" y="169.00" fill="#152f40" font-size="21" text-anchor="middle" font-weight="700">1</text>
+<text x="268.00" y="222.00" fill="#152f40" font-size="20" text-anchor="middle" font-weight="450">0.121</text>
+<text x="368.00" y="111.00" fill="#152f40" font-size="19" text-anchor="middle" font-weight="500">第 3 条</text>
+<circle cx="368.00" cy="161.00" r="22.00" fill="#fff" stroke="#bdd0d8" stroke-width="2"/>
+<text x="368.00" y="169.00" fill="#152f40" font-size="21" text-anchor="middle" font-weight="700">2</text>
+<text x="368.00" y="222.00" fill="#152f40" font-size="20" text-anchor="middle" font-weight="450">0.221</text>
+<text x="503.00" y="111.00" fill="#152f40" font-size="19" text-anchor="middle" font-weight="500">第 53 条</text>
+<circle cx="503.00" cy="161.00" r="22.00" fill="#fff" stroke="#bdd0d8" stroke-width="2"/>
+<text x="503.00" y="169.00" fill="#152f40" font-size="21" text-anchor="middle" font-weight="700">52</text>
+<text x="503.00" y="222.00" fill="#152f40" font-size="20" text-anchor="middle" font-weight="450">5.220</text>
+<text x="603.00" y="111.00" fill="#2957a4" font-size="19" text-anchor="middle" font-weight="650">第 54 条</text>
+<circle cx="603.00" cy="161.00" r="22.00" fill="#2957a4" stroke="#2957a4" stroke-width="2"/>
+<text x="603.00" y="169.00" fill="white" font-size="21" text-anchor="middle" font-weight="700">53</text>
+<text x="603.00" y="222.00" fill="#2957a4" font-size="20" text-anchor="middle" font-weight="650">5.320</text>
+<text x="703.00" y="111.00" fill="#152f40" font-size="19" text-anchor="middle" font-weight="500">第 55 条</text>
+<circle cx="703.00" cy="161.00" r="22.00" fill="#fff" stroke="#bdd0d8" stroke-width="2"/>
+<text x="703.00" y="169.00" fill="#152f40" font-size="21" text-anchor="middle" font-weight="700">54</text>
+<text x="703.00" y="222.00" fill="#152f40" font-size="20" text-anchor="middle" font-weight="450">5.420</text>
+<circle cx="423.00" cy="161.00" r="2.80" fill="#456270" stroke="#456270" stroke-width="0"/>
+<circle cx="435.00" cy="161.00" r="2.80" fill="#456270" stroke="#456270" stroke-width="0"/>
+<circle cx="447.00" cy="161.00" r="2.80" fill="#456270" stroke="#456270" stroke-width="0"/>
+<rect x="20.00" y="263.00" width="760.00" height="354.00" rx="12" fill="#fff" stroke="#cfdede" stroke-width="1.2"/>
+<text x="40.00" y="300.00" fill="#152f40" font-size="22" text-anchor="start" font-weight="700">放大其中的 1.1 秒</text>
+<line x1="382.00" y1="294.00" x2="411.00" y2="294.00" stroke="#152f40" stroke-width="3.2" stroke-linecap="round" stroke-dasharray="6 5"/>
+<text x="420.00" y="299.00" fill="#152f40" font-size="19" text-anchor="start" font-weight="600">光学参考</text>
+<line x1="562.00" y1="294.00" x2="591.00" y2="294.00" stroke="#b65122" stroke-width="3.2" stroke-linecap="round"/>
+<text x="600.00" y="299.00" fill="#b65122" font-size="19" text-anchor="start" font-weight="600">测距仪原始读数</text>
+<text x="43.00" y="340.00" fill="#516c79" font-size="18" text-anchor="start" font-weight="500">cm</text>
+<text x="86.00" y="525.86" fill="#516c79" font-size="18" text-anchor="end" font-weight="500">275</text>
+<line x1="99.00" y1="519.86" x2="731.00" y2="519.86" stroke="#dce8e8" stroke-width="1.4" stroke-linecap="round"/>
+<text x="86.00" y="479.58" fill="#516c79" font-size="18" text-anchor="end" font-weight="500">325</text>
+<line x1="99.00" y1="473.58" x2="731.00" y2="473.58" stroke="#dce8e8" stroke-width="1.4" stroke-linecap="round"/>
+<text x="86.00" y="433.30" fill="#516c79" font-size="18" text-anchor="end" font-weight="500">375</text>
+<line x1="99.00" y1="427.30" x2="731.00" y2="427.30" stroke="#dce8e8" stroke-width="1.4" stroke-linecap="round"/>
+<text x="86.00" y="387.02" fill="#516c79" font-size="18" text-anchor="end" font-weight="500">425</text>
+<line x1="99.00" y1="381.02" x2="731.00" y2="381.02" stroke="#dce8e8" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="99.00" y1="344.00" x2="99.00" y2="543.00" stroke="#bdd0d8" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="99.00" y1="543.00" x2="731.00" y2="543.00" stroke="#bdd0d8" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="99.00" y1="543.00" x2="99.00" y2="549.00" stroke="#bdd0d8" stroke-width="1.7" stroke-linecap="round"/>
+<text x="99.00" y="571.00" fill="#516c79" font-size="18" text-anchor="middle" font-weight="500">4.920</text>
+<line x1="213.89" y1="543.00" x2="213.89" y2="549.00" stroke="#bdd0d8" stroke-width="1.7" stroke-linecap="round"/>
+<text x="213.89" y="571.00" fill="#516c79" font-size="18" text-anchor="middle" font-weight="500">5.120</text>
+<line x1="328.83" y1="543.00" x2="328.83" y2="549.00" stroke="#bdd0d8" stroke-width="1.7" stroke-linecap="round"/>
+<text x="328.83" y="571.00" fill="#516c79" font-size="18" text-anchor="middle" font-weight="500">5.320</text>
+<line x1="443.73" y1="543.00" x2="443.73" y2="549.00" stroke="#bdd0d8" stroke-width="1.7" stroke-linecap="round"/>
+<text x="443.73" y="571.00" fill="#516c79" font-size="18" text-anchor="middle" font-weight="500">5.520</text>
+<line x1="558.78" y1="543.00" x2="558.78" y2="549.00" stroke="#bdd0d8" stroke-width="1.7" stroke-linecap="round"/>
+<text x="558.78" y="571.00" fill="#516c79" font-size="18" text-anchor="middle" font-weight="500">5.720</text>
+<line x1="672.01" y1="543.00" x2="672.01" y2="549.00" stroke="#bdd0d8" stroke-width="1.7" stroke-linecap="round"/>
+<text x="672.01" y="571.00" fill="#516c79" font-size="18" text-anchor="middle" font-weight="500">5.917</text>
+<line x1="328.83" y1="418.64" x2="328.83" y2="543.00" stroke="#2957a4" stroke-width="1.7" stroke-linecap="round" stroke-dasharray="5 5"/>
+<line x1="672.01" y1="528.79" x2="672.01" y2="543.00" stroke="#b65122" stroke-width="1.7" stroke-linecap="round" stroke-dasharray="5 5"/>
+<polyline points="99.00,425.22 156.45,420.45 213.89,415.47 271.37,410.13 328.83,404.35 386.29,398.33 443.73,392.64 501.18,387.56 558.78,382.73 616.05,377.82 672.01,372.64 731.00,367.17" fill="none" stroke="#152f40" stroke-width="2.9" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 5"/>
+<polyline points="99.00,431.93 156.45,428.23 213.89,420.82 271.37,418.05 328.83,410.64 386.29,403.24 443.73,402.31 501.18,392.13 558.78,391.20 616.05,382.87 672.01,520.79 731.00,368.99" fill="none" stroke="#b65122" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="99.00" cy="431.93" r="4.30" fill="white" stroke="#b65122" stroke-width="2.7"/>
+<circle cx="156.45" cy="428.23" r="4.30" fill="white" stroke="#b65122" stroke-width="2.7"/>
+<circle cx="213.89" cy="420.82" r="4.30" fill="white" stroke="#b65122" stroke-width="2.7"/>
+<circle cx="271.37" cy="418.05" r="4.30" fill="white" stroke="#b65122" stroke-width="2.7"/>
+<circle cx="328.83" cy="410.64" r="4.30" fill="white" stroke="#b65122" stroke-width="2.7"/>
+<circle cx="386.29" cy="403.24" r="4.30" fill="white" stroke="#b65122" stroke-width="2.7"/>
+<circle cx="443.73" cy="402.31" r="4.30" fill="white" stroke="#b65122" stroke-width="2.7"/>
+<circle cx="501.18" cy="392.13" r="4.30" fill="white" stroke="#b65122" stroke-width="2.7"/>
+<circle cx="558.78" cy="391.20" r="4.30" fill="white" stroke="#b65122" stroke-width="2.7"/>
+<circle cx="616.05" cy="382.87" r="4.30" fill="white" stroke="#b65122" stroke-width="2.7"/>
+<circle cx="672.01" cy="520.79" r="4.30" fill="white" stroke="#b65122" stroke-width="2.7"/>
+<circle cx="731.00" cy="368.99" r="4.30" fill="white" stroke="#b65122" stroke-width="2.7"/>
+<circle cx="328.83" cy="410.64" r="9.00" fill="white" stroke="#2957a4" stroke-width="3.7"/>
+<circle cx="328.83" cy="410.64" r="4.00" fill="#2957a4" stroke="#2957a4" stroke-width="0"/>
+<circle cx="672.01" cy="520.79" r="9.00" fill="white" stroke="#b65122" stroke-width="3.7"/>
+<circle cx="672.01" cy="520.79" r="4.00" fill="#b65122" stroke="#b65122" stroke-width="0"/>
+<text x="328.83" y="343.00" fill="#2957a4" font-size="20" text-anchor="middle" font-weight="700">编号 53</text>
+<line x1="328.83" y1="351.00" x2="328.83" y2="395.64" stroke="#2957a4" stroke-width="1.8" stroke-linecap="round"/>
+<text x="343.83" y="440.64" fill="#2957a4" font-size="21" text-anchor="start" font-weight="700">393 cm</text>
+<text x="638.01" y="480.00" fill="#b65122" font-size="20" text-anchor="end" font-weight="700">编号 59</text>
+<text x="638.01" y="515.00" fill="#b65122" font-size="21" text-anchor="end" font-weight="700">274 cm</text>
+<line x1="643.01" y1="516.00" x2="660.01" y2="520.79" stroke="#b65122" stroke-width="1.7" stroke-linecap="round"/>
+<text x="409.00" y="601.00" fill="#456270" font-size="19" text-anchor="middle" font-weight="550">实验计时（秒）</text>
+</g>
+</svg>
