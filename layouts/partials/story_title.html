@@ -1,0 +1,6 @@
+{{- /* If the series name is already displayed, omit it from the headline. */ -}}
+{{- $title := .Title -}}
+{{- with .Params.series -}}
+  {{- $title = strings.TrimPrefix (printf "[%s] " (index . 0)) $title -}}
+{{- end -}}
+{{- return $title -}}

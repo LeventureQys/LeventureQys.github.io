@@ -1,88 +1,25 @@
-{{ if .Params.pdf }}
+{{- if and .IsPage (eq .Section "posts") }}
+<script>
+  try {
+    for (const key of ['size', 'type']) {
+      const saved = localStorage.getItem('reading-' + key);
+      if (saved) document.documentElement.dataset[key] = saved;
+    }
+  } catch {}
+</script>
+{{- end }}
+{{- if .Params.pdf }}
 <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
 <script>
-  pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
-</script>
-<style>
-.pdf-viewer { position: relative; margin: 1.5rem 0; }
-.pdf-viewer .pdf-canvas-wrapper { text-align: center; background: #f5f5f5; border-radius: 6px; overflow: auto; }
-.pdf-viewer .pdf-canvas { display: block; margin: 0 auto; max-width: 100%; height: auto; box-shadow: 0 2px 8px rgba(0,0,0,.1); }
-.pdf-viewer .pdf-controls { position: sticky; top: 10px; z-index: 10; display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 10px; width: fit-content; max-width: calc(100% - 20px); margin: 0 auto 10px; padding: 8px 10px; border: 1px solid rgba(0,0,0,.12); border-radius: 8px; background: rgba(255,255,255,.92); box-shadow: 0 4px 14px rgba(0,0,0,.14); backdrop-filter: blur(8px); font-family: inherit; }
-.pdf-viewer .pdf-controls button,
-.pdf-viewer .pdf-download { display: inline-flex; align-items: center; justify-content: center; min-height: 32px; padding: 4px 14px; border: 1px solid #ccc; border-radius: 4px; background: #fff; color: #222; cursor: pointer; font: inherit; font-size: 14px; line-height: 1.4; text-decoration: none; }
-.pdf-viewer .pdf-controls button:hover,
-.pdf-viewer .pdf-download:hover { background: #f0f0f0; }
-.pdf-viewer .pdf-controls button:disabled { cursor: not-allowed; opacity: .45; }
-.pdf-viewer .pdf-download { border-color: #3b82f6; background: #3b82f6; color: #fff; }
-.pdf-viewer .pdf-download:hover { background: #2563eb; color: #fff; }
-.pdf-viewer .pdf-loading { text-align: center; padding: 24px 12px; color: #888; font-size: 14px; }
-body.dark .pdf-viewer .pdf-controls { border-color: rgba(255,255,255,.16); background: rgba(29,30,32,.92); }
-body.dark .pdf-viewer .pdf-controls button { border-color: #555; background: #2e2e33; color: #ddd; }
-body.dark .pdf-viewer .pdf-controls button:hover { background: #3a3a40; }
-@media (max-width: 480px) {
-  .pdf-viewer .pdf-controls { top: 6px; gap: 6px; max-width: calc(100% - 12px); padding: 6px; }
-  .pdf-viewer .pdf-controls button,
-  .pdf-viewer .pdf-download { padding: 4px 9px; font-size: 13px; }
-}
-</style>
-{{ end }}
-{{ if .Params.math }}
-{{- /* KaTeX 全部本地托管（static/vendor/katex）。之前 katex.min.js 与 auto-render.min.js
-       走 cdn.jsdelivr.net，JS 加载失败时页面只剩 $...$ 源文本，且 CDN 被墙/被代理拦截时
-       没有任何提示。字体与 CSS 本来就是本地文件，这里把脚本也补齐，页面不再依赖外网。 */ -}}
-<link rel="stylesheet" href="{{ "/vendor/katex/katex.min.css" | relURL }}">
-<script defer src="{{ "/vendor/katex/katex.min.js" | relURL }}"></script>
-<script defer src="{{ "/vendor/katex/auto-render.min.js" | relURL }}"></script>
-<script>
-  (function () {
-    function renderAllMath() {
-      if (typeof renderMathInElement !== 'function') {
-        return;
-      }
-
-      var mathBlocks = document.querySelectorAll('.math.math-display');
-      for (var i = 0; i < mathBlocks.length; i++) {
-        var block = mathBlocks[i];
-        var source = block.textContent.trim();
-
-        if (source.slice(0, 2) !== '$$' || source.slice(-2) !== '$$') {
-          continue;
-        }
-
-        var inner = source.slice(2, -2).trim();
-        var hasEnvironment = /\\begin\{[a-zA-Z*]+\}/.test(inner);
-        var hasLineBreak = inner.indexOf('\\\\') !== -1;
-
-        if (hasLineBreak && !hasEnvironment) {
-          var wrapper = inner.indexOf('&') !== -1 ? 'aligned' : 'gathered';
-          block.textContent = '$$\n\\begin{' + wrapper + '}\n' + inner + '\n\\end{' + wrapper + '}\n$$';
-        }
-      }
-
-      var mathNodes = document.querySelectorAll('.math');
-      for (var j = 0; j < mathNodes.length; j++) {
-        renderMathInElement(mathNodes[j], {
-          delimiters: [
-            {left: '$$', right: '$$', display: true},
-            {left: '$', right: '$', display: false},
-            {left: '\\(', right: '\\)', display: false},
-            {left: '\\[', right: '\\]', display: true}
-          ],
-          ignoredTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code'],
-          ignoredClasses: ['highlight', 'chroma'],
-          throwOnError: false,
-          strict: 'ignore'
-        });
-      }
-    }
-
-    // defer 脚本在 DOMContentLoaded 之前执行，正常走事件即可；若页面被 bfcache
-    // 恢复或脚本晚于 DOM 就绪，则直接渲染，避免出现“永远等不到事件”的情况。
-    if (document.readyState === 'loading') {
-      document.addEventListener('DOMContentLoaded', renderAllMath);
-    } else {
-      renderAllMath();
-    }
-  })();
+  if (window.pdfjsLib) {
+    pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+  }
 </script>
 {{ end }}
+{{- if .Params.math }}
+<link rel="stylesheet" href="{{ "vendor/katex/katex.min.css" | relURL }}">
+<script defer src="{{ "vendor/katex/katex.min.js" | relURL }}"></script>
+<script defer src="{{ "vendor/katex/auto-render.min.js" | relURL }}"></script>
+{{- $math := resources.Get "js/math.js" | minify | fingerprint }}
+<script defer src="{{ $math.RelPermalink }}"></script>
+{{- end }}

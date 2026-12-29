@@ -1,0 +1,42 @@
+{{- define "main" }}
+<article class="post-single">
+  {{- if .Param "ShowToc" }}{{ partial "toc.html" . }}{{ end }}
+  <div class="reader">
+    <header class="post-header">
+      {{ partial "breadcrumbs.html" . }}
+      {{- /* Keep short clauses and their punctuation on the same line. */}}
+      <h1 class="post-title">
+        {{- range findRE "[^，。：？！、]+[，。：？！、]*|[，。：？！、]+" (partial "story_title.html" .) -}}
+          <span>{{ . }}</span>
+        {{- end -}}
+        {{- if .Draft }}（草稿）{{ end -}}
+      </h1>
+      {{ with .Description }}<p class="post-description">{{ . }}</p>{{ end }}
+      <div class="byline">
+        {{- if not (.Param "hideMeta") }}
+        <div class="story-meta">
+          {{ if not (.Param "hideAuthor") }}<span class="author">{{ partial "author.html" . }}</span>{{ end }}
+          {{ partial "entry_meta.html" . }}
+        </div>
+        {{- end }}
+        {{- if not .Params.pdf }}{{ partial "reading_options.html" . }}{{ end }}
+      </div>
+    </header>
+    {{- $hidden := .Param "cover.hiddenInSingle" | default (.Param "cover.hidden") }}
+    {{- partial "cover.html" (dict "cxt" . "IsSingle" true "isHidden" $hidden) }}
+    <div class="post-content">
+      {{- if .Param "disableAnchoredHeadings" }}{{ .Content }}{{ else }}{{ partial "anchored_headings.html" .Content }}{{ end }}
+    </div>
+    <footer class="post-footer">
+      <ul class="post-tags">
+        {{- range .GetTerms "tags" }}<li><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></li>{{ end }}
+      </ul>
+      {{- if .Param "ShowPostNavLinks" }}{{ partial "post_nav_links.html" . }}{{ end }}
+      {{- if and site.Params.ShowShareButtons (ne .Params.disableShare true) }}{{ partial "share_icons.html" . }}{{ end }}
+    </footer>
+    {{- if .Param "comments" }}{{ partial "comments.html" . }}{{ end }}
+  </div>
+</article>
+{{- $reader := resources.Get "js/reader.js" | minify | fingerprint }}
+<script defer src="{{ $reader.RelPermalink }}"></script>
+{{- end }}

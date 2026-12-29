@@ -187,8 +187,7 @@ $$
 
 $$
 \mathbf C
-\begin{bmatrix}1\\1\\1\end{bmatrix}
-=
+\begin{bmatrix}1\\1\\1\end{bmatrix} =
 \begin{bmatrix}6\\0\\0\end{bmatrix}
 $$
 

@@ -1,0 +1,16 @@
+<article class="featured{{ if .Params.featureImage }} illustrated{{ end }}">
+  <div class="feature-copy">
+    <div class="feature-label">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 3 7 7-2 .5-5 4-.4 4L6 11l4-.5 4-5L14 3Zm-4 12-6.5 6.5"/></svg>
+      置顶文章
+      {{ with .Params.series }}<span>{{ index . 0 }}</span>{{ end }}
+    </div>
+    <h1><a class="story-link" href="{{ .RelPermalink }}">{{ partial "story_title.html" . }}</a>{{ if .Draft }}（草稿）{{ end }}</h1>
+    {{- if not (.Param "hideSummary") }}<p>{{ .Description | default (.Summary | plainify | htmlUnescape) }}</p>{{ end }}
+    {{- if not (.Param "hideMeta") }}<div class="story-meta">{{ partial "entry_meta.html" . }}</div>{{ end }}
+    <span class="read-more" aria-hidden="true">阅读全文 <svg viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></span>
+  </div>
+  {{- with .Params.featureImage }}
+  <img src="{{ . | relURL }}" width="1536" height="1024" alt="" fetchpriority="high">
+  {{- end }}
+</article>

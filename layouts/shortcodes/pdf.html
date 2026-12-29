@@ -2,9 +2,9 @@
 {{- $id := delimit (seq 1 8 | shuffle) "" -}}
 <div class="pdf-viewer" id="pdf-{{ $id }}" data-src="{{ $src }}">
   <div class="pdf-controls">
-    <button class="pdf-prev" type="button" disabled>&#8592; Previous</button>
-    <span class="pdf-page-info">Page <span class="pdf-page-num">0</span> / <span class="pdf-page-count">0</span></span>
-    <button class="pdf-next" type="button" disabled>Next &#8594;</button>
+    <button class="pdf-prev" type="button" disabled>← 上一页</button>
+    <span class="pdf-page-info"><span class="pdf-page-num">0</span> / <span class="pdf-page-count">0</span></span>
+    <button class="pdf-next" type="button" disabled>下一页 →</button>
     <a class="pdf-download" href="{{ $src }}" download>下载 PDF</a>
   </div>
   <div class="pdf-loading" role="status">正在加载 PDF 预览...</div>

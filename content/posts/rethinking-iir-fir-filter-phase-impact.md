@@ -11,6 +11,7 @@ series: ["旧日谈"]
 ShowToc: true
 TocOpen: true
 sticky: true
+featureImage: "/img/essays/filter-phase.webp"
 ---
 
 # IIR 与 FIR 濾波器对音频相位的影响

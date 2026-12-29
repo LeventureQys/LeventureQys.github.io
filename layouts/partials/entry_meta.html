@@ -1,0 +1,7 @@
+<time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format site.Params.dateFormat }}</time>
+{{- if .Param "ShowReadingTime" }}
+<span class="reading-time">
+  <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 6.5V12l3.5 2"/></svg>
+  {{ i18n "read_time" .ReadingTime }}阅读
+</span>
+{{- end }}

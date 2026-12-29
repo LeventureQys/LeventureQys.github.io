@@ -66,9 +66,9 @@ $$\tilde{q}_i = \operatorname{DZ}\!\left(\frac{q_i^{\text{pool}}}{\max(a_i, 0.15
 | 3 | $\text{div}_i$ | 面内二维散度 $\partial_x u + \partial_y v$ | `0.015` | `1.0` |
 | 4 | $\text{curl}_i$ | 面内二维旋度 $\partial_x v - \partial_y u$ | `0.015` | `1.0` |
 | 5 | $\gamma_i$ | 面内偏剪切应变幅值 $\sqrt{(\partial_x u - \partial_y v)^2 + (\partial_y u + \partial_x v)^2}$ | `0.025` | `1.0` |
-| 6, 7 | $\Delta I_i, |\Delta I|_i$ | 当前帧相对基准帧灰度差及其绝对值 | `1.2` | `× 0.05` |
-| 8, 9 | $r_i, |r|_i$ | 光流回对齐灰度残差 $I(\mathbf{x}+\mathbf{u}) - I_0(\mathbf{x})$ 及其绝对值 | `1.2` | `× 0.05` |
-| 10 | $c_{6,i}$ | 局部光度显著接触占比 $\mathbb{I}(|\Delta I| > 6)$ | `0.0` | `1.0` |
+| 6, 7 | $\Delta I_i, \lvert\Delta I\rvert_i$ | 当前帧相对基准帧灰度差及其绝对值 | `1.2` | `× 0.05` |
+| 8, 9 | $r_i, \lvert r\rvert_i$ | 光流回对齐灰度残差 $I(\mathbf{x}+\mathbf{u}) - I_0(\mathbf{x})$ 及其绝对值 | `1.2` | `× 0.05` |
+| 10 | $c_{6,i}$ | 局部光度显著接触占比 $\mathbb{I}(\lvert\Delta I\rvert > 6)$ | `0.0` | `1.0` |
 
 对约 $0.2\text{ s}$ 前的历史帧执行完全相同的还原，得到单元变化率（粘弹性速率代理）：
 $$\dot{u}_i = u_i - u_i^{\text{prev}}, \quad \dot{v}_i = v_i - v_i^{\text{prev}}, \quad \dot{\gamma}_i = \gamma_i - \gamma_i^{\text{prev}}, \quad \dot{r}_i = r_i - r_i^{\text{prev}}, \quad \dot{|r|}_i = |r|_i - |r|_i^{\text{prev}}, \quad \dot{\text{div}}_i = \text{div}_i - \text{div}_i^{\text{prev}}, \quad \dot{\text{curl}}_i = \text{curl}_i - \text{curl}_i^{\text{prev}}$$

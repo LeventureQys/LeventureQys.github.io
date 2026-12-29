@@ -1,0 +1,26 @@
+<header class="header">
+  <nav class="nav" aria-label="主导航">
+    <a class="wordmark" href="{{ site.Home.RelPermalink }}" accesskey="h">
+      <img src="{{ "mark.svg" | relURL }}" alt="" width="34" height="34">
+      {{ site.Title }}
+    </a>
+    <ul id="menu">
+      {{- range site.Menus.main }}
+      {{- $current := or (eq $.RelPermalink .URL) (and (ne .URL "/") (hasPrefix $.RelPermalink .URL)) }}
+      <li><a href="{{ .URL | relLangURL }}" {{ if $current }}aria-current="page"{{ end }}>{{ .Name }}</a></li>
+      {{- end }}
+    </ul>
+    <div class="nav-actions">
+      <a href="{{ "search/" | relLangURL }}" accesskey="/" aria-label="搜索文章" title="搜索 (Alt + /)">
+        <svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5.5 5.5"/></svg>
+      </a>
+      {{ partial "social_icons.html" (dict "align" "") }}
+      {{ if not site.Params.disableThemeToggle }}
+      <button id="theme-toggle" type="button" accesskey="t" aria-label="切换明暗主题" title="切换明暗主题 (Alt + T)">
+        <svg id="moon" viewBox="0 0 24 24"><path d="M20.8 14A9 9 0 0 1 10 3.2 9 9 0 1 0 20.8 14Z"/></svg>
+        <svg id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+      </button>
+      {{ end }}
+    </div>
+  </nav>
+</header>

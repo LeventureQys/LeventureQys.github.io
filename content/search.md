@@ -1,5 +1,5 @@
 ---
-title: "Search"
-placeholder: Search demo site with full text fuzzy search ...
+title: "搜索"
+placeholder: "搜索文章标题和正文…"
 layout: "search"
 ---

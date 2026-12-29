@@ -1,0 +1,44 @@
+.pdf-viewer {
+  margin-block: 1.5rem;
+  font: .9rem/1.5 var(--sans);
+}
+.pdf-canvas-wrapper {
+  background: var(--code-bg);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  overflow: auto;
+}
+.pdf-canvas { display: block; margin: 0 auto; max-width: 100%; height: auto; }
+.pdf-controls {
+  position: sticky;
+  top: 10px;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  width: fit-content;
+  margin: 0 auto 16px;
+  padding: 8px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--entry);
+  box-shadow: 0 3px 15px #19160e0d;
+}
+.pdf-controls button, .pdf-controls a.pdf-download {
+  display: inline-flex;
+  padding: 6px 12px;
+  border-radius: 6px;
+  color: var(--primary);
+  text-decoration: none;
+}
+.pdf-controls button:hover { background: var(--code-bg); }
+.pdf-controls button:disabled { cursor: not-allowed; opacity: .45; }
+.pdf-controls a.pdf-download { background: var(--primary); color: var(--theme); }
+.pdf-controls a.pdf-download:hover { background: var(--accent); }
+.pdf-loading { text-align: center; padding: 24px 12px; color: var(--secondary); }
+@media (max-width: 480px) {
+  .pdf-controls { gap: 6px; padding: 6px; font-size: .82rem; }
+  .pdf-controls button, .pdf-controls a.pdf-download { padding-inline: 6px; }
+}

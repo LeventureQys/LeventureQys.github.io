@@ -1,5 +1,7 @@
 baseURL: https://leventureqys.github.io/
-locale: en-us
+defaultContentLanguage: zh
+locale: zh-CN
+hasCJKLanguage: true
 title: LeventureTecTips
 theme: ["PaperMod"]
 
@@ -24,6 +26,12 @@ params:
   ShowBreadCrumbs: true
   ShowCodeCopyButtons: true
   ShowToc: true
+  dateFormat: "2006年1月2日"
+  assets:
+    favicon: mark.svg
+    safari_pinned_tab: mark.svg
+    theme_color: "#faf9f5"
+    disableScrollBarStyle: true
   homeInfoParams:
     Title: LeventureTecTips
     Content: >
@@ -45,20 +53,25 @@ params:
 
 menu:
   main:
-    - name: Archive
-      url: archives
+    - name: 首页
+      url: /
+      weight: 1
+    - name: 归档
+      url: /archives/
       weight: 5
-    - name: Search
-      url: search/
+    - name: 分类
+      url: /categories/
       weight: 10
-    - name: Tags
-      url: tags/
+    - name: 标签
+      url: /tags/
       weight: 15
-    - name: Categories
-      url: categories/
-      weight: 20
 
 markup:
+  tableOfContents:
+    startLevel: 1
+    endLevel: 6
+  highlight:
+    noClasses: false
   goldmark:
     extensions:
       passthrough:
