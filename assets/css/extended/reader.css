@@ -243,16 +243,24 @@
 .reading-panel input:checked + span { background: var(--primary); color: var(--theme); }
 .reading-panel input:focus-visible + span { outline: 2px solid var(--accent); outline-offset: 2px; }
 
-/* The same navigation is sticky on desktop and a modal drawer on compact screens. */
-.post-single:has(.contents) {
-  display: grid;
-  grid-template-columns: minmax(0, 14.25rem) minmax(0, 46rem);
-  gap: 7%;
-}
-.contents {
-  align-self: start;
-  position: sticky;
-  top: 36px;
+/* Keep the TOC near the left edge and center the article when space allows. */
+@media (width > 1080px) {
+  .main:has(.post-single > .contents) {
+    max-width: none;
+    padding-inline: 24px;
+  }
+  .post-single:has(.contents) {
+    display: grid;
+    grid-template-columns: minmax(14.25rem, 1fr) minmax(0, 46rem) 1fr;
+    column-gap: 3rem;
+  }
+  .contents {
+    max-width: 20rem;
+    text-wrap: balance;
+    align-self: start;
+    position: sticky;
+    top: 36px;
+  }
 }
 #toc-sidebar {
   margin: 0;
@@ -294,8 +302,6 @@
 #toc-toggle-btn, #toc-close-btn { display: none; }
 
 @media (max-width: 1080px) {
-  .post-single:has(.contents), .contents { display: block; }
-  .contents { position: static; }
   #toc-toggle-btn {
     display: flex;
     align-items: center;
