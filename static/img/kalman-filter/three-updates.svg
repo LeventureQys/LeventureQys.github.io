@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="559" viewBox="0 0 760 559" role="img" aria-labelledby="three-updates-title three-updates-desc">
+<title id="three-updates-title">同样预测 100、量到 110，更新结果为什么不同？</title>
+<desc id="three-updates-desc">三个独立场景都从稳态的后验方差 6 出发。正常测量用 40%，一次漏测后采用约 48.3%，测量方差升到 30 时采用 25%。</desc>
+<g font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" stroke-linejoin="round" stroke-linecap="round" fill="#162e3b">
+<rect x="1" y="1" width="758" height="557" rx="14" fill="#fafaf7" stroke="#dbdfdb" stroke-width="1.4" opacity="1"/>
+<text x="89" y="46" text-anchor="middle" font-size="24" font-weight="690" fill="#2363a0">预测 100</text>
+<text x="671" y="46" text-anchor="middle" font-size="24" font-weight="690" fill="#b85321">测量 110</text>
+<text x="380" y="46" text-anchor="middle" font-size="21" font-weight="530" fill="#526c7a">距离（厘米）</text>
+<text x="34" y="99" text-anchor="start" font-size="23" font-weight="660" fill="#162e3b">正常收到测量</text>
+<text x="722" y="99" text-anchor="end" font-size="23" font-weight="600" fill="#04745b">K = 0.4</text>
+<path d="M89 168L671 168" stroke="#cad6d6" stroke-width="6" fill="none"/>
+<path d="M89 168L321.8 168" stroke="#04745b" stroke-width="6" fill="none"/>
+<path d="M147.2 178L147.2 183" stroke="#839da7" stroke-width="1.6" fill="none"/>
+<path d="M205.4 178L205.4 183" stroke="#839da7" stroke-width="1.6" fill="none"/>
+<path d="M263.6 178L263.6 183" stroke="#839da7" stroke-width="1.6" fill="none"/>
+<path d="M321.8 178L321.8 183" stroke="#839da7" stroke-width="1.6" fill="none"/>
+<path d="M380 178L380 183" stroke="#839da7" stroke-width="1.6" fill="none"/>
+<path d="M438.2 178L438.2 183" stroke="#839da7" stroke-width="1.6" fill="none"/>
+<path d="M496.4 178L496.4 183" stroke="#839da7" stroke-width="1.6" fill="none"/>
+<path d="M554.6 178L554.6 183" stroke="#839da7" stroke-width="1.6" fill="none"/>
+<path d="M612.8 178L612.8 183" stroke="#839da7" stroke-width="1.6" fill="none"/>
+<circle cx="89" cy="168" r="9.7" fill="#2363a0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="671" cy="168" r="9.7" fill="#b85321" stroke="#ffffff" stroke-width="2"/>
+<path d="M308.8,168 321.8,155 334.8,168 321.8,181Z" fill="#04745b" stroke="#ffffff" stroke-width="1.7" opacity="1"/>
+<text x="321.8" y="147" text-anchor="middle" font-size="28" font-weight="700" fill="#04745b">104</text>
+<text x="89" y="210" text-anchor="middle" font-size="20" font-weight="510" fill="#526c7a">100</text>
+<text x="205.4" y="210" text-anchor="middle" font-size="20" font-weight="510" fill="#526c7a">102</text>
+<text x="321.8" y="210" text-anchor="middle" font-size="20" font-weight="510" fill="#526c7a">104</text>
+<text x="438.2" y="210" text-anchor="middle" font-size="20" font-weight="510" fill="#526c7a">106</text>
+<text x="554.6" y="210" text-anchor="middle" font-size="20" font-weight="510" fill="#526c7a">108</text>
+<text x="671" y="210" text-anchor="middle" font-size="20" font-weight="510" fill="#526c7a">110</text>
+<path d="M29 230L731 230" stroke="#dbdfdb" stroke-width="1.5" fill="none"/>
+<text x="34" y="255" text-anchor="start" font-size="23" font-weight="660" fill="#162e3b">中途漏了一次</text>
+<text x="722" y="255" text-anchor="end" font-size="23" font-weight="600" fill="#04745b">K ≈ 0.483</text>
+<path d="M89 324L671 324" stroke="#cad6d6" stroke-width="6" fill="none"/>
+<path d="M89 324L369.97 324" stroke="#04745b" stroke-width="6" fill="none"/>
+<path d="M147.2 334L147.2 339" stroke="#839da7" stroke-width="1.6" fill="none"/>
+<path d="M205.4 334L205.4 339" stroke="#839da7" stroke-width="1.6" fill="none"/>
+<path d="M263.6 334L263.6 339" stroke="#839da7" stroke-width="1.6" fill="none"/>
+<path d="M321.8 334L321.8 339" stroke="#839da7" stroke-width="1.6" fill="none"/>
+<path d="M380 334L380 339" stroke="#839da7" stroke-width="1.6" fill="none"/>
+<path d="M438.2 334L438.2 339" stroke="#839da7" stroke-width="1.6" fill="none"/>
+<path d="M496.4 334L496.4 339" stroke="#839da7" stroke-width="1.6" fill="none"/>
+<path d="M554.6 334L554.6 339" stroke="#839da7" stroke-width="1.6" fill="none"/>
+<path d="M612.8 334L612.8 339" stroke="#839da7" stroke-width="1.6" fill="none"/>
+<circle cx="89" cy="324" r="9.7" fill="#2363a0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="671" cy="324" r="9.7" fill="#b85321" stroke="#ffffff" stroke-width="2"/>
+<path d="M356.97,324 369.97,311 382.97,324 369.97,337Z" fill="#04745b" stroke="#ffffff" stroke-width="1.7" opacity="1"/>
+<text x="369.97" y="303" text-anchor="middle" font-size="28" font-weight="700" fill="#04745b">104.83</text>
+<text x="89" y="366" text-anchor="middle" font-size="20" font-weight="510" fill="#526c7a">100</text>
+<text x="205.4" y="366" text-anchor="middle" font-size="20" font-weight="510" fill="#526c7a">102</text>
+<text x="321.8" y="366" text-anchor="middle" font-size="20" font-weight="510" fill="#526c7a">104</text>
+<text x="438.2" y="366" text-anchor="middle" font-size="20" font-weight="510" fill="#526c7a">106</text>
+<text x="554.6" y="366" text-anchor="middle" font-size="20" font-weight="510" fill="#526c7a">108</text>
+<text x="671" y="366" text-anchor="middle" font-size="20" font-weight="510" fill="#526c7a">110</text>
+<path d="M29 386L731 386" stroke="#dbdfdb" stroke-width="1.5" fill="none"/>
+<text x="34" y="411" text-anchor="start" font-size="23" font-weight="660" fill="#162e3b">仪器噪声方差翻倍</text>
+<text x="722" y="411" text-anchor="end" font-size="23" font-weight="600" fill="#04745b">K = 0.25</text>
+<path d="M89 480L671 480" stroke="#cad6d6" stroke-width="6" fill="none"/>
+<path d="M89 480L234.5 480" stroke="#04745b" stroke-width="6" fill="none"/>
+<path d="M147.2 490L147.2 495" stroke="#839da7" stroke-width="1.6" fill="none"/>
+<path d="M205.4 490L205.4 495" stroke="#839da7" stroke-width="1.6" fill="none"/>
+<path d="M263.6 490L263.6 495" stroke="#839da7" stroke-width="1.6" fill="none"/>
+<path d="M321.8 490L321.8 495" stroke="#839da7" stroke-width="1.6" fill="none"/>
+<path d="M380 490L380 495" stroke="#839da7" stroke-width="1.6" fill="none"/>
+<path d="M438.2 490L438.2 495" stroke="#839da7" stroke-width="1.6" fill="none"/>
+<path d="M496.4 490L496.4 495" stroke="#839da7" stroke-width="1.6" fill="none"/>
+<path d="M554.6 490L554.6 495" stroke="#839da7" stroke-width="1.6" fill="none"/>
+<path d="M612.8 490L612.8 495" stroke="#839da7" stroke-width="1.6" fill="none"/>
+<circle cx="89" cy="480" r="9.7" fill="#2363a0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="671" cy="480" r="9.7" fill="#b85321" stroke="#ffffff" stroke-width="2"/>
+<path d="M221.5,480 234.5,467 247.5,480 234.5,493Z" fill="#04745b" stroke="#ffffff" stroke-width="1.7" opacity="1"/>
+<text x="234.5" y="459" text-anchor="middle" font-size="28" font-weight="700" fill="#04745b">102.5</text>
+<text x="89" y="522" text-anchor="middle" font-size="20" font-weight="510" fill="#526c7a">100</text>
+<text x="205.4" y="522" text-anchor="middle" font-size="20" font-weight="510" fill="#526c7a">102</text>
+<text x="321.8" y="522" text-anchor="middle" font-size="20" font-weight="510" fill="#526c7a">104</text>
+<text x="438.2" y="522" text-anchor="middle" font-size="20" font-weight="510" fill="#526c7a">106</text>
+<text x="554.6" y="522" text-anchor="middle" font-size="20" font-weight="510" fill="#526c7a">108</text>
+<text x="671" y="522" text-anchor="middle" font-size="20" font-weight="510" fill="#526c7a">110</text>
+</g>
+</svg>

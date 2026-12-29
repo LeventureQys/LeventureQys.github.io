@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="575" viewBox="0 0 760 575" role="img" aria-labelledby="one-stream-title one-stream-desc">
+<title id="one-stream-title">只给一列读数，两种解释都说得通</title>
+<desc id="one-stream-desc">上、下两幅的观测点完全一样。蓝色假想轨迹分别表现平稳移动和随着读数起伏的运动，两者都没有独立证据验证。</desc>
+<g font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" stroke-linejoin="round" stroke-linecap="round" fill="#162e3b">
+<rect x="1" y="1" width="758" height="573" rx="14" fill="#fafaf7" stroke="#dbdfdb" stroke-width="1.4" opacity="1"/>
+<circle cx="111" cy="40" r="7" fill="#b85321" stroke="#ffffff" stroke-width="2"/>
+<text x="137" y="47" text-anchor="start" font-size="23" font-weight="620" fill="#b85321">拿到的读数</text>
+<path d="M380 40L412 40" stroke="#2363a0" stroke-width="4.5" fill="none"/>
+<text x="421" y="47" text-anchor="start" font-size="23" font-weight="620" fill="#2363a0">一种可能的真实轨迹</text>
+<text x="32" y="94" text-anchor="start" font-size="25" font-weight="660" fill="#162e3b">假如车走得很稳</text>
+<text x="723" y="94" text-anchor="end" font-size="19" font-weight="600" fill="#526c7a">距离（厘米）</text>
+<path d="M78 248.2L723 248.2" stroke="#dbdfdb" stroke-width="1.5" fill="none"/>
+<text x="65" y="255.2" text-anchor="end" font-size="20" font-weight="500" fill="#526c7a">98</text>
+<path d="M78 216.6L723 216.6" stroke="#dbdfdb" stroke-width="1.5" fill="none"/>
+<text x="65" y="223.6" text-anchor="end" font-size="20" font-weight="500" fill="#526c7a">100</text>
+<path d="M78 185L723 185" stroke="#dbdfdb" stroke-width="1.5" fill="none"/>
+<text x="65" y="192" text-anchor="end" font-size="20" font-weight="500" fill="#526c7a">102</text>
+<path d="M78 153.4L723 153.4" stroke="#dbdfdb" stroke-width="1.5" fill="none"/>
+<text x="65" y="160.4" text-anchor="end" font-size="20" font-weight="500" fill="#526c7a">104</text>
+<path d="M78 121.8L723 121.8" stroke="#dbdfdb" stroke-width="1.5" fill="none"/>
+<text x="65" y="128.8" text-anchor="end" font-size="20" font-weight="500" fill="#526c7a">106</text>
+<path d="M99,216.6 166,209.23 233,201.85 300,194.48 367,187.11 434,179.73 501,172.36 568,164.99 635,157.61 702,150.24" fill="none" stroke="#2363a0" stroke-width="4" opacity="1"/>
+<path d="M99 216.6L99 216.6" stroke="#839da7" stroke-width="2" stroke-dasharray="4 4" fill="none"/>
+<circle cx="99" cy="216.6" r="8" fill="#b85321" stroke="#ffffff" stroke-width="2.3"/>
+<path d="M166 209.23L166 185" stroke="#839da7" stroke-width="2" stroke-dasharray="4 4" fill="none"/>
+<circle cx="166" cy="185" r="8" fill="#b85321" stroke="#ffffff" stroke-width="2.3"/>
+<path d="M233 201.85L233 232.4" stroke="#839da7" stroke-width="2" stroke-dasharray="4 4" fill="none"/>
+<circle cx="233" cy="232.4" r="8" fill="#b85321" stroke="#ffffff" stroke-width="2.3"/>
+<path d="M300 194.48L300 169.2" stroke="#839da7" stroke-width="2" stroke-dasharray="4 4" fill="none"/>
+<circle cx="300" cy="169.2" r="8" fill="#b85321" stroke="#ffffff" stroke-width="2.3"/>
+<path d="M367 187.11L367 200.8" stroke="#839da7" stroke-width="2" stroke-dasharray="4 4" fill="none"/>
+<circle cx="367" cy="200.8" r="8" fill="#b85321" stroke="#ffffff" stroke-width="2.3"/>
+<path d="M434 179.73L434 248.2" stroke="#839da7" stroke-width="2" stroke-dasharray="4 4" fill="none"/>
+<circle cx="434" cy="248.2" r="8" fill="#b85321" stroke="#ffffff" stroke-width="2.3"/>
+<path d="M501 172.36L501 185" stroke="#839da7" stroke-width="2" stroke-dasharray="4 4" fill="none"/>
+<circle cx="501" cy="185" r="8" fill="#b85321" stroke="#ffffff" stroke-width="2.3"/>
+<path d="M568 164.99L568 137.6" stroke="#839da7" stroke-width="2" stroke-dasharray="4 4" fill="none"/>
+<circle cx="568" cy="137.6" r="8" fill="#b85321" stroke="#ffffff" stroke-width="2.3"/>
+<path d="M635 157.61L635 169.2" stroke="#839da7" stroke-width="2" stroke-dasharray="4 4" fill="none"/>
+<circle cx="635" cy="169.2" r="8" fill="#b85321" stroke="#ffffff" stroke-width="2.3"/>
+<path d="M702 150.24L702 121.8" stroke="#839da7" stroke-width="2" stroke-dasharray="4 4" fill="none"/>
+<circle cx="702" cy="121.8" r="8" fill="#b85321" stroke="#ffffff" stroke-width="2.3"/>
+<path d="M29 290L731 290" stroke="#dbdfdb" stroke-width="1.5" fill="none"/>
+<text x="32" y="325" text-anchor="start" font-size="25" font-weight="660" fill="#162e3b">假如仪器量得很准</text>
+<text x="723" y="325" text-anchor="end" font-size="19" font-weight="600" fill="#526c7a">距离（厘米）</text>
+<path d="M78 479.2L723 479.2" stroke="#dbdfdb" stroke-width="1.5" fill="none"/>
+<text x="65" y="486.2" text-anchor="end" font-size="20" font-weight="500" fill="#526c7a">98</text>
+<path d="M78 447.6L723 447.6" stroke="#dbdfdb" stroke-width="1.5" fill="none"/>
+<text x="65" y="454.6" text-anchor="end" font-size="20" font-weight="500" fill="#526c7a">100</text>
+<path d="M78 416L723 416" stroke="#dbdfdb" stroke-width="1.5" fill="none"/>
+<text x="65" y="423" text-anchor="end" font-size="20" font-weight="500" fill="#526c7a">102</text>
+<path d="M78 384.4L723 384.4" stroke="#dbdfdb" stroke-width="1.5" fill="none"/>
+<text x="65" y="391.4" text-anchor="end" font-size="20" font-weight="500" fill="#526c7a">104</text>
+<path d="M78 352.8L723 352.8" stroke="#dbdfdb" stroke-width="1.5" fill="none"/>
+<text x="65" y="359.8" text-anchor="end" font-size="20" font-weight="500" fill="#526c7a">106</text>
+<path d="M99,444.44 166,420.74 233,458.98 300,395.3 367,436.54 434,475.09 501,414.42 568,373.34 635,395.46 702,357.54" fill="none" stroke="#2363a0" stroke-width="4" opacity="1"/>
+<circle cx="99" cy="447.6" r="8" fill="#b85321" stroke="#ffffff" stroke-width="2.3"/>
+<circle cx="166" cy="416" r="8" fill="#b85321" stroke="#ffffff" stroke-width="2.3"/>
+<circle cx="233" cy="463.4" r="8" fill="#b85321" stroke="#ffffff" stroke-width="2.3"/>
+<circle cx="300" cy="400.2" r="8" fill="#b85321" stroke="#ffffff" stroke-width="2.3"/>
+<circle cx="367" cy="431.8" r="8" fill="#b85321" stroke="#ffffff" stroke-width="2.3"/>
+<circle cx="434" cy="479.2" r="8" fill="#b85321" stroke="#ffffff" stroke-width="2.3"/>
+<circle cx="501" cy="416" r="8" fill="#b85321" stroke="#ffffff" stroke-width="2.3"/>
+<circle cx="568" cy="368.6" r="8" fill="#b85321" stroke="#ffffff" stroke-width="2.3"/>
+<circle cx="635" cy="400.2" r="8" fill="#b85321" stroke="#ffffff" stroke-width="2.3"/>
+<circle cx="702" cy="352.8" r="8" fill="#b85321" stroke="#ffffff" stroke-width="2.3"/>
+<text x="99" y="524" text-anchor="middle" font-size="21" font-weight="500" fill="#526c7a">1</text>
+<text x="166" y="524" text-anchor="middle" font-size="21" font-weight="500" fill="#526c7a">2</text>
+<text x="233" y="524" text-anchor="middle" font-size="21" font-weight="500" fill="#526c7a">3</text>
+<text x="300" y="524" text-anchor="middle" font-size="21" font-weight="500" fill="#526c7a">4</text>
+<text x="367" y="524" text-anchor="middle" font-size="21" font-weight="500" fill="#526c7a">5</text>
+<text x="434" y="524" text-anchor="middle" font-size="21" font-weight="500" fill="#526c7a">6</text>
+<text x="501" y="524" text-anchor="middle" font-size="21" font-weight="500" fill="#526c7a">7</text>
+<text x="568" y="524" text-anchor="middle" font-size="21" font-weight="500" fill="#526c7a">8</text>
+<text x="635" y="524" text-anchor="middle" font-size="21" font-weight="500" fill="#526c7a">9</text>
+<text x="702" y="524" text-anchor="middle" font-size="21" font-weight="500" fill="#526c7a">10</text>
+<text x="725" y="555" text-anchor="end" font-size="20" font-weight="600" fill="#526c7a">第几次测量</text>
+</g>
+</svg>

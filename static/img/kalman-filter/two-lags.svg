@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="502" viewBox="0 0 760 502" role="img" aria-labelledby="two-lags-title two-lags-desc">
+<title id="two-lags-title">多等一个间隔，差值里多了什么？</title>
+<desc id="two-lags-desc">首尾测量各带一次噪声。间隔一步时运动贡献一份 Q，隔两步时运动贡献两份 Q，两次测量仍贡献两份 R。</desc>
+<g font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" stroke-linejoin="round" stroke-linecap="round" fill="#162e3b">
+<rect x="1" y="1" width="758" height="500" rx="14" fill="#fafaf7" stroke="#dbdfdb" stroke-width="1.4" opacity="1"/>
+<text x="32" y="45" text-anchor="start" font-size="26" font-weight="690" fill="#162e3b">换一个间隔再相减</text>
+<text x="726" y="45" text-anchor="end" font-size="20" font-weight="520" fill="#526c7a">每一步相隔 0.1 秒</text>
+<text x="34" y="98" text-anchor="start" font-size="23" font-weight="660" fill="#162e3b">相隔一步</text>
+<text x="723" y="98" text-anchor="end" font-size="24" font-weight="600" fill="#162e3b">A = Q + 2R</text>
+<path d="M116 138L642 138" stroke="#dbdfdb" stroke-width="4" fill="none"/>
+<rect x="135" y="123" width="225" height="30" rx="4" fill="#dfedf9"  opacity="1"/>
+<text x="247.5" y="145" text-anchor="middle" font-size="20" font-weight="670" fill="#2363a0">一步运动  Q</text>
+<circle cx="116" cy="138" r="10" fill="#b85321" stroke="#b85321" stroke-width="2.4"/>
+<text x="116" y="186" text-anchor="middle" font-size="21" font-weight="580" fill="#162e3b">0.0 秒</text>
+<text x="116" y="219" text-anchor="middle" font-size="20" font-weight="650" fill="#b85321">测量噪声  R</text>
+<circle cx="379" cy="138" r="10" fill="#b85321" stroke="#b85321" stroke-width="2.4"/>
+<text x="379" y="186" text-anchor="middle" font-size="21" font-weight="580" fill="#162e3b">0.1 秒</text>
+<text x="379" y="219" text-anchor="middle" font-size="20" font-weight="650" fill="#b85321">测量噪声  R</text>
+<circle cx="642" cy="138" r="10" fill="#fafaf7" stroke="#839da7" stroke-width="2.4"/>
+<text x="642" y="186" text-anchor="middle" font-size="21" font-weight="580" fill="#526c7a">0.2 秒</text>
+<text x="642" y="219" text-anchor="middle" font-size="20" font-weight="480" fill="#526c7a">还没用到</text>
+<path d="M29 254L731 254" stroke="#dbdfdb" stroke-width="1.5" fill="none"/>
+<text x="34" y="309" text-anchor="start" font-size="23" font-weight="660" fill="#162e3b">相隔两步</text>
+<text x="723" y="309" text-anchor="end" font-size="24" font-weight="600" fill="#162e3b">B = 2Q + 2R</text>
+<path d="M116 349L642 349" stroke="#dbdfdb" stroke-width="4" fill="none"/>
+<rect x="135" y="334" width="225" height="30" rx="4" fill="#dfedf9"  opacity="1"/>
+<text x="247.5" y="356" text-anchor="middle" font-size="20" font-weight="670" fill="#2363a0">一步运动  Q</text>
+<rect x="398" y="334" width="225" height="30" rx="4" fill="#dfedf9"  opacity="1"/>
+<text x="510.5" y="356" text-anchor="middle" font-size="20" font-weight="670" fill="#2363a0">一步运动  Q</text>
+<circle cx="116" cy="349" r="10" fill="#b85321" stroke="#b85321" stroke-width="2.4"/>
+<text x="116" y="397" text-anchor="middle" font-size="21" font-weight="580" fill="#162e3b">0.0 秒</text>
+<text x="116" y="430" text-anchor="middle" font-size="20" font-weight="650" fill="#b85321">测量噪声  R</text>
+<circle cx="379" cy="349" r="10" fill="#fafaf7" stroke="#839da7" stroke-width="2.4"/>
+<text x="379" y="397" text-anchor="middle" font-size="21" font-weight="580" fill="#526c7a">0.1 秒</text>
+<text x="379" y="430" text-anchor="middle" font-size="20" font-weight="480" fill="#526c7a">这次不取</text>
+<circle cx="642" cy="349" r="10" fill="#b85321" stroke="#b85321" stroke-width="2.4"/>
+<text x="642" y="397" text-anchor="middle" font-size="21" font-weight="580" fill="#162e3b">0.2 秒</text>
+<text x="642" y="430" text-anchor="middle" font-size="20" font-weight="650" fill="#b85321">测量噪声  R</text>
+</g>
+</svg>

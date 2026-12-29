@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="527" viewBox="0 0 760 527" role="img" aria-labelledby="blind-replay-title blind-replay-desc">
+<title id="blind-replay-title">把真实位置盖住，只看仪器和屏幕</title>
+<desc id="blind-replay-desc">原始 UWB 测距在 5.917 秒从 423 降到 274 厘米。增益固定为 0.4，显示从 413.43 降到 357.66 厘米。下一次读数为 438 厘米时，显示回到 389.79。</desc>
+<g font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" stroke-linejoin="round" stroke-linecap="round" fill="#162e3b">
+<rect x="1" y="1" width="758" height="525" rx="14" fill="#fafaf7" stroke="#dbdfdb" stroke-width="1.4" opacity="1"/>
+<circle cx="92" cy="39" r="7" fill="#b85321" stroke="#ffffff" stroke-width="2"/>
+<text x="118" y="46" text-anchor="start" font-size="23" font-weight="620" fill="#b85321">仪器原始读数</text>
+<path d="M379 39L411 39" stroke="#04745b" stroke-width="4.5" fill="none"/>
+<text x="420" y="46" text-anchor="start" font-size="23" font-weight="620" fill="#04745b">屏幕显示值（K = 0.4）</text>
+<text x="33" y="86" text-anchor="start" font-size="20" font-weight="660" fill="#526c7a">距离（厘米）</text>
+<rect x="300.46" y="99" width="26" height="321" rx="3" fill="#f8e7da"  opacity="1"/>
+<path d="M78 391.6L725 391.6" stroke="#dbdfdb" stroke-width="1.5" fill="none"/>
+<text x="65" y="398.6" text-anchor="end" font-size="20" font-weight="500" fill="#526c7a">280</text>
+<path d="M78 326L725 326" stroke="#dbdfdb" stroke-width="1.5" fill="none"/>
+<text x="65" y="333" text-anchor="end" font-size="20" font-weight="500" fill="#526c7a">320</text>
+<path d="M78 260.4L725 260.4" stroke="#dbdfdb" stroke-width="1.5" fill="none"/>
+<text x="65" y="267.4" text-anchor="end" font-size="20" font-weight="500" fill="#526c7a">360</text>
+<path d="M78 194.8L725 194.8" stroke="#dbdfdb" stroke-width="1.5" fill="none"/>
+<text x="65" y="201.8" text-anchor="end" font-size="20" font-weight="500" fill="#526c7a">400</text>
+<path d="M78 129.2L725 129.2" stroke="#dbdfdb" stroke-width="1.5" fill="none"/>
+<text x="65" y="136.2" text-anchor="end" font-size="20" font-weight="500" fill="#526c7a">440</text>
+<path d="M93,191.52 148.48,173.48 204.11,171.84 259.42,157.08 313.46,401.44 370.43,132.48 425.92,142.32 481.41,132.48 536.88,114.44 592.44,104.6 647.86,106.24 703.49,91.48" fill="none" stroke="#b85321" stroke-width="2" stroke-dasharray="6 6" opacity="1"/>
+<circle cx="93" cy="191.52" r="5.6" fill="#b85321" stroke="#ffffff" stroke-width="2"/>
+<circle cx="148.48" cy="173.48" r="5.6" fill="#b85321" stroke="#ffffff" stroke-width="2"/>
+<circle cx="204.11" cy="171.84" r="5.6" fill="#b85321" stroke="#ffffff" stroke-width="2"/>
+<circle cx="259.42" cy="157.08" r="5.6" fill="#b85321" stroke="#ffffff" stroke-width="2"/>
+<circle cx="313.46" cy="401.44" r="8" fill="#b85321" stroke="#ffffff" stroke-width="2"/>
+<circle cx="370.43" cy="132.48" r="8" fill="#b85321" stroke="#ffffff" stroke-width="2"/>
+<circle cx="425.92" cy="142.32" r="5.6" fill="#b85321" stroke="#ffffff" stroke-width="2"/>
+<circle cx="481.41" cy="132.48" r="5.6" fill="#b85321" stroke="#ffffff" stroke-width="2"/>
+<circle cx="536.88" cy="114.44" r="5.6" fill="#b85321" stroke="#ffffff" stroke-width="2"/>
+<circle cx="592.44" cy="104.6" r="5.6" fill="#b85321" stroke="#ffffff" stroke-width="2"/>
+<circle cx="647.86" cy="106.24" r="5.6" fill="#b85321" stroke="#ffffff" stroke-width="2"/>
+<circle cx="703.49" cy="91.48" r="5.6" fill="#b85321" stroke="#ffffff" stroke-width="2"/>
+<path d="M93,202.43 148.48,190.85 204.11,183.24 259.42,172.78 313.46,264.24 370.43,211.54 425.92,183.85 481.41,163.3 536.88,143.76 592.44,128.09 647.86,119.35 703.49,108.2" fill="none" stroke="#04745b" stroke-width="4" opacity="1"/>
+<circle cx="93" cy="202.43" r="5.6" fill="#04745b" stroke="#ffffff" stroke-width="2"/>
+<circle cx="148.48" cy="190.85" r="5.6" fill="#04745b" stroke="#ffffff" stroke-width="2"/>
+<circle cx="204.11" cy="183.24" r="5.6" fill="#04745b" stroke="#ffffff" stroke-width="2"/>
+<circle cx="259.42" cy="172.78" r="5.6" fill="#04745b" stroke="#ffffff" stroke-width="2"/>
+<circle cx="313.46" cy="264.24" r="8" fill="#04745b" stroke="#ffffff" stroke-width="2"/>
+<circle cx="370.43" cy="211.54" r="8" fill="#04745b" stroke="#ffffff" stroke-width="2"/>
+<circle cx="425.92" cy="183.85" r="5.6" fill="#04745b" stroke="#ffffff" stroke-width="2"/>
+<circle cx="481.41" cy="163.3" r="5.6" fill="#04745b" stroke="#ffffff" stroke-width="2"/>
+<circle cx="536.88" cy="143.76" r="5.6" fill="#04745b" stroke="#ffffff" stroke-width="2"/>
+<circle cx="592.44" cy="128.09" r="5.6" fill="#04745b" stroke="#ffffff" stroke-width="2"/>
+<circle cx="647.86" cy="119.35" r="5.6" fill="#04745b" stroke="#ffffff" stroke-width="2"/>
+<circle cx="703.49" cy="108.2" r="5.6" fill="#04745b" stroke="#ffffff" stroke-width="2"/>
+<path d="M93 423L93 431" stroke="#526c7a" stroke-width="1.8" fill="none"/>
+<text x="93" y="458" text-anchor="middle" font-size="20" font-weight="510" fill="#526c7a">5.520</text>
+<path d="M313.46 423L313.46 431" stroke="#526c7a" stroke-width="1.8" fill="none"/>
+<text x="313.46" y="458" text-anchor="middle" font-size="20" font-weight="680" fill="#b85321">5.917</text>
+<path d="M481.41 423L481.41 431" stroke="#526c7a" stroke-width="1.8" fill="none"/>
+<text x="481.41" y="458" text-anchor="middle" font-size="20" font-weight="510" fill="#526c7a">6.219</text>
+<path d="M703.49 423L703.49 431" stroke="#526c7a" stroke-width="1.8" fill="none"/>
+<text x="703.49" y="458" text-anchor="middle" font-size="20" font-weight="510" fill="#526c7a">6.620</text>
+<text x="725" y="504" text-anchor="end" font-size="21" font-weight="600" fill="#526c7a">实验计时（秒）</text>
+<text x="291.46" y="406.44" text-anchor="end" font-size="25" font-weight="690" fill="#b85321" paint-order="stroke" stroke="#fafaf7" stroke-width="6">274</text>
+<text x="368.43" y="111.48" text-anchor="middle" font-size="23" font-weight="690" fill="#b85321" paint-order="stroke" stroke="#fafaf7" stroke-width="6">438</text>
+<text x="285.46" y="286.24" text-anchor="end" font-size="24" font-weight="690" fill="#04745b" paint-order="stroke" stroke="#fafaf7" stroke-width="6">357.66</text>
+<path d="M374.43,221.54 408.43,255 443.43,255" fill="none" stroke="#04745b" stroke-width="1.9" opacity="1"/>
+<text x="453.43" y="263" text-anchor="start" font-size="24" font-weight="660" fill="#04745b">389.79</text>
+<text x="253.46" y="136.08" text-anchor="middle" font-size="22" font-weight="690" fill="#b85321" paint-order="stroke" stroke="#fafaf7" stroke-width="6">423</text>
+</g>
+</svg>

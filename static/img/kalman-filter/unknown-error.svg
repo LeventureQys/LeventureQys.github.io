@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="447" viewBox="0 0 760 447" role="img" aria-labelledby="unknown-error-title unknown-error-desc">
+<title id="unknown-error-title">同一个新息，可能对应两个完全不同的预测误差</title>
+<desc id="unknown-error-desc">预测都在 100，测量都在 110。若真值为 101，预测差 1 厘米。若真值为 109，预测差 9 厘米。真值是假设的，两次能直接算出的新息都等于 10。</desc>
+<g font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" stroke-linejoin="round" stroke-linecap="round" fill="#162e3b">
+<rect x="1" y="1" width="758" height="445" rx="14" fill="#fafaf7" stroke="#dbdfdb" stroke-width="1.4" opacity="1"/>
+<text x="98" y="50" text-anchor="middle" font-size="25" font-weight="690" fill="#2363a0">预测 100</text>
+<text x="664" y="50" text-anchor="middle" font-size="25" font-weight="690" fill="#b85321">测量 110</text>
+<path d="M98 100L664 100" stroke="#162e3b" stroke-width="1.8" fill="none"/>
+<path d="M98 91L98 109" stroke="#162e3b" stroke-width="2" fill="none"/>
+<path d="M98,100 110,95 110,105Z" fill="#162e3b"  opacity="1"/>
+<path d="M664 91L664 109" stroke="#162e3b" stroke-width="2" fill="none"/>
+<path d="M664,100 652,95 652,105Z" fill="#162e3b"  opacity="1"/>
+<text x="381" y="88" text-anchor="middle" font-size="23" font-weight="630" fill="#162e3b">新息始终是 10 厘米</text>
+<path d="M98 200L664 200" stroke="#b1c4c9" stroke-width="3" fill="none"/>
+<path d="M98 200L154.6 200" stroke="#7851a5" stroke-width="6.3" fill="none"/>
+<path d="M98 209L98 218" stroke="#526c7a" stroke-width="1.5" fill="none"/>
+<text x="98" y="242" text-anchor="middle" font-size="19" font-weight="500" fill="#526c7a">100</text>
+<path d="M154.6 209L154.6 218" stroke="#526c7a" stroke-width="1.5" fill="none"/>
+<text x="154.6" y="242" text-anchor="middle" font-size="19" font-weight="500" fill="#526c7a">101</text>
+<path d="M211.2 209L211.2 218" stroke="#526c7a" stroke-width="1.5" fill="none"/>
+<text x="211.2" y="242" text-anchor="middle" font-size="19" font-weight="500" fill="#526c7a">102</text>
+<path d="M267.8 209L267.8 218" stroke="#526c7a" stroke-width="1.5" fill="none"/>
+<text x="267.8" y="242" text-anchor="middle" font-size="19" font-weight="500" fill="#526c7a">103</text>
+<path d="M324.4 209L324.4 218" stroke="#526c7a" stroke-width="1.5" fill="none"/>
+<text x="324.4" y="242" text-anchor="middle" font-size="19" font-weight="500" fill="#526c7a">104</text>
+<path d="M381 209L381 218" stroke="#526c7a" stroke-width="1.5" fill="none"/>
+<text x="381" y="242" text-anchor="middle" font-size="19" font-weight="500" fill="#526c7a">105</text>
+<path d="M437.6 209L437.6 218" stroke="#526c7a" stroke-width="1.5" fill="none"/>
+<text x="437.6" y="242" text-anchor="middle" font-size="19" font-weight="500" fill="#526c7a">106</text>
+<path d="M494.2 209L494.2 218" stroke="#526c7a" stroke-width="1.5" fill="none"/>
+<text x="494.2" y="242" text-anchor="middle" font-size="19" font-weight="500" fill="#526c7a">107</text>
+<path d="M550.8 209L550.8 218" stroke="#526c7a" stroke-width="1.5" fill="none"/>
+<text x="550.8" y="242" text-anchor="middle" font-size="19" font-weight="500" fill="#526c7a">108</text>
+<path d="M607.4 209L607.4 218" stroke="#526c7a" stroke-width="1.5" fill="none"/>
+<text x="607.4" y="242" text-anchor="middle" font-size="19" font-weight="500" fill="#526c7a">109</text>
+<path d="M664 209L664 218" stroke="#526c7a" stroke-width="1.5" fill="none"/>
+<text x="664" y="242" text-anchor="middle" font-size="19" font-weight="500" fill="#526c7a">110</text>
+<circle cx="98" cy="200" r="8.8" fill="#2363a0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="664" cy="200" r="8.8" fill="#b85321" stroke="#ffffff" stroke-width="2"/>
+<path d="M143.6,200 154.6,189 165.6,200 154.6,211Z" fill="#7851a5" stroke="#ffffff" stroke-width="1.7" opacity="1"/>
+<path d="M154.6 186L154.6 163" stroke="#7851a5" stroke-width="2" fill="none"/>
+<text x="154.6" y="153" text-anchor="middle" font-size="22" font-weight="680" fill="#7851a5">假如真值是 101</text>
+<text x="381" y="182" text-anchor="middle" font-size="22" font-weight="680" fill="#7851a5">预测少了 1 厘米</text>
+<path d="M29 269L731 269" stroke="#dbdfdb" stroke-width="1.5" fill="none"/>
+<path d="M98 343L664 343" stroke="#b1c4c9" stroke-width="3" fill="none"/>
+<path d="M98 343L607.4 343" stroke="#7851a5" stroke-width="6.3" fill="none"/>
+<path d="M98 352L98 361" stroke="#526c7a" stroke-width="1.5" fill="none"/>
+<text x="98" y="385" text-anchor="middle" font-size="19" font-weight="500" fill="#526c7a">100</text>
+<path d="M154.6 352L154.6 361" stroke="#526c7a" stroke-width="1.5" fill="none"/>
+<text x="154.6" y="385" text-anchor="middle" font-size="19" font-weight="500" fill="#526c7a">101</text>
+<path d="M211.2 352L211.2 361" stroke="#526c7a" stroke-width="1.5" fill="none"/>
+<text x="211.2" y="385" text-anchor="middle" font-size="19" font-weight="500" fill="#526c7a">102</text>
+<path d="M267.8 352L267.8 361" stroke="#526c7a" stroke-width="1.5" fill="none"/>
+<text x="267.8" y="385" text-anchor="middle" font-size="19" font-weight="500" fill="#526c7a">103</text>
+<path d="M324.4 352L324.4 361" stroke="#526c7a" stroke-width="1.5" fill="none"/>
+<text x="324.4" y="385" text-anchor="middle" font-size="19" font-weight="500" fill="#526c7a">104</text>
+<path d="M381 352L381 361" stroke="#526c7a" stroke-width="1.5" fill="none"/>
+<text x="381" y="385" text-anchor="middle" font-size="19" font-weight="500" fill="#526c7a">105</text>
+<path d="M437.6 352L437.6 361" stroke="#526c7a" stroke-width="1.5" fill="none"/>
+<text x="437.6" y="385" text-anchor="middle" font-size="19" font-weight="500" fill="#526c7a">106</text>
+<path d="M494.2 352L494.2 361" stroke="#526c7a" stroke-width="1.5" fill="none"/>
+<text x="494.2" y="385" text-anchor="middle" font-size="19" font-weight="500" fill="#526c7a">107</text>
+<path d="M550.8 352L550.8 361" stroke="#526c7a" stroke-width="1.5" fill="none"/>
+<text x="550.8" y="385" text-anchor="middle" font-size="19" font-weight="500" fill="#526c7a">108</text>
+<path d="M607.4 352L607.4 361" stroke="#526c7a" stroke-width="1.5" fill="none"/>
+<text x="607.4" y="385" text-anchor="middle" font-size="19" font-weight="500" fill="#526c7a">109</text>
+<path d="M664 352L664 361" stroke="#526c7a" stroke-width="1.5" fill="none"/>
+<text x="664" y="385" text-anchor="middle" font-size="19" font-weight="500" fill="#526c7a">110</text>
+<circle cx="98" cy="343" r="8.8" fill="#2363a0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="664" cy="343" r="8.8" fill="#b85321" stroke="#ffffff" stroke-width="2"/>
+<path d="M596.4,343 607.4,332 618.4,343 607.4,354Z" fill="#7851a5" stroke="#ffffff" stroke-width="1.7" opacity="1"/>
+<path d="M607.4 329L607.4 306" stroke="#7851a5" stroke-width="2" fill="none"/>
+<text x="607.4" y="296" text-anchor="middle" font-size="22" font-weight="680" fill="#7851a5">假如真值是 109</text>
+<text x="381" y="325" text-anchor="middle" font-size="22" font-weight="680" fill="#7851a5">预测少了 9 厘米</text>
+<text x="722" y="427" text-anchor="end" font-size="20" font-weight="600" fill="#526c7a">位置（厘米）</text>
+</g>
+</svg>

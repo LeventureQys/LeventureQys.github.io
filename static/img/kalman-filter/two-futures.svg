@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="574" viewBox="0 0 760 574" role="img" aria-labelledby="two-futures-title two-futures-desc">
+<title id="two-futures-title">同样量到 110，下一次会怎样？</title>
+<desc id="two-futures-desc">两组数据都以 100、110 开始，增益始终取 0.4。一次跳动和持续变化对估计的影响不同，第三次分别显示 102.4 和 106.4 厘米。</desc>
+<g font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" stroke-linejoin="round" stroke-linecap="round" fill="#162e3b">
+<rect x="1" y="1" width="758" height="572" rx="14" fill="#fafaf7" stroke="#dbdfdb" stroke-width="1.4" opacity="1"/>
+<circle cx="107" cy="37" r="7" fill="#b85321" stroke="#ffffff" stroke-width="2"/>
+<text x="133" y="44" text-anchor="start" font-size="23" font-weight="620" fill="#b85321">测距仪读数</text>
+<path d="M373 37L405 37" stroke="#04745b" stroke-width="4.5" fill="none"/>
+<text x="414" y="44" text-anchor="start" font-size="23" font-weight="620" fill="#04745b">屏幕显示值</text>
+<text x="32" y="90" text-anchor="start" font-size="25" font-weight="660" fill="#162e3b">只跳了一次</text>
+<text x="723" y="90" text-anchor="end" font-size="19" font-weight="600" fill="#526c7a">距离（厘米）</text>
+<rect x="180" y="101" width="44" height="155" rx="5" fill="#f8e9d8"  opacity="1"/>
+<rect x="276" y="101" width="44" height="155" rx="5" fill="#dfeee8"  opacity="1"/>
+<path d="M75 241L719 241" stroke="#dbdfdb" stroke-width="1.5" fill="none"/>
+<text x="62" y="248" text-anchor="end" font-size="20" font-weight="500" fill="#526c7a">100</text>
+<path d="M75 177L719 177" stroke="#dbdfdb" stroke-width="1.5" fill="none"/>
+<text x="62" y="184" text-anchor="end" font-size="20" font-weight="500" fill="#526c7a">105</text>
+<path d="M75 113L719 113" stroke="#dbdfdb" stroke-width="1.5" fill="none"/>
+<text x="62" y="120" text-anchor="end" font-size="20" font-weight="500" fill="#526c7a">110</text>
+<path d="M106,241 202,113 298,241 394,241 490,241 586,241 682,241" fill="none" stroke="#b85321" stroke-width="2.2" stroke-dasharray="5 7" opacity="1"/>
+<path d="M106,241 202,189.8 298,210.28 394,222.57 490,229.94 586,234.36 682,237.02" fill="none" stroke="#04745b" stroke-width="4" opacity="1"/>
+<circle cx="106" cy="241" r="6.4" fill="#04745b" stroke="#ffffff" stroke-width="1.9"/>
+<circle cx="202" cy="189.8" r="6.4" fill="#04745b" stroke="#ffffff" stroke-width="1.9"/>
+<circle cx="298" cy="210.28" r="6.4" fill="#04745b" stroke="#ffffff" stroke-width="1.9"/>
+<circle cx="394" cy="222.57" r="6.4" fill="#04745b" stroke="#ffffff" stroke-width="1.9"/>
+<circle cx="490" cy="229.94" r="6.4" fill="#04745b" stroke="#ffffff" stroke-width="1.9"/>
+<circle cx="586" cy="234.36" r="6.4" fill="#04745b" stroke="#ffffff" stroke-width="1.9"/>
+<circle cx="682" cy="237.02" r="6.4" fill="#04745b" stroke="#ffffff" stroke-width="1.9"/>
+<circle cx="106" cy="241" r="7.5" fill="#b85321" stroke="#ffffff" stroke-width="2"/>
+<circle cx="106" cy="241" r="4" fill="#04745b" />
+<circle cx="202" cy="113" r="7.5" fill="#b85321" stroke="#ffffff" stroke-width="2"/>
+<circle cx="298" cy="241" r="7.5" fill="#b85321" stroke="#ffffff" stroke-width="2"/>
+<circle cx="394" cy="241" r="7.5" fill="#b85321" stroke="#ffffff" stroke-width="2"/>
+<circle cx="490" cy="241" r="7.5" fill="#b85321" stroke="#ffffff" stroke-width="2"/>
+<circle cx="586" cy="241" r="7.5" fill="#b85321" stroke="#ffffff" stroke-width="2"/>
+<circle cx="682" cy="241" r="7.5" fill="#b85321" stroke="#ffffff" stroke-width="2"/>
+<text x="187" y="173.8" text-anchor="end" font-size="22" font-weight="690" fill="#04745b" paint-order="stroke" stroke="#fafaf7" stroke-width="5">104</text>
+<text x="308" y="191.28" text-anchor="start" font-size="23" font-weight="700" fill="#04745b" paint-order="stroke" stroke="#fafaf7" stroke-width="5">102.4</text>
+<path d="M29 284L731 284" stroke="#dbdfdb" stroke-width="1.5" fill="none"/>
+<text x="32" y="323" text-anchor="start" font-size="25" font-weight="660" fill="#162e3b">连续报 110</text>
+<text x="723" y="323" text-anchor="end" font-size="19" font-weight="600" fill="#526c7a">距离（厘米）</text>
+<rect x="180" y="334" width="44" height="155" rx="5" fill="#f8e9d8"  opacity="1"/>
+<rect x="276" y="334" width="44" height="155" rx="5" fill="#dfeee8"  opacity="1"/>
+<path d="M75 474L719 474" stroke="#dbdfdb" stroke-width="1.5" fill="none"/>
+<text x="62" y="481" text-anchor="end" font-size="20" font-weight="500" fill="#526c7a">100</text>
+<path d="M75 410L719 410" stroke="#dbdfdb" stroke-width="1.5" fill="none"/>
+<text x="62" y="417" text-anchor="end" font-size="20" font-weight="500" fill="#526c7a">105</text>
+<path d="M75 346L719 346" stroke="#dbdfdb" stroke-width="1.5" fill="none"/>
+<text x="62" y="353" text-anchor="end" font-size="20" font-weight="500" fill="#526c7a">110</text>
+<path d="M106,474 202,346 298,346 394,346 490,346 586,346 682,346" fill="none" stroke="#b85321" stroke-width="2.2" stroke-dasharray="5 7" opacity="1"/>
+<path d="M106,474 202,422.8 298,392.08 394,373.65 490,362.59 586,355.95 682,351.97" fill="none" stroke="#04745b" stroke-width="4" opacity="1"/>
+<circle cx="106" cy="474" r="6.4" fill="#04745b" stroke="#ffffff" stroke-width="1.9"/>
+<circle cx="202" cy="422.8" r="6.4" fill="#04745b" stroke="#ffffff" stroke-width="1.9"/>
+<circle cx="298" cy="392.08" r="6.4" fill="#04745b" stroke="#ffffff" stroke-width="1.9"/>
+<circle cx="394" cy="373.65" r="6.4" fill="#04745b" stroke="#ffffff" stroke-width="1.9"/>
+<circle cx="490" cy="362.59" r="6.4" fill="#04745b" stroke="#ffffff" stroke-width="1.9"/>
+<circle cx="586" cy="355.95" r="6.4" fill="#04745b" stroke="#ffffff" stroke-width="1.9"/>
+<circle cx="682" cy="351.97" r="6.4" fill="#04745b" stroke="#ffffff" stroke-width="1.9"/>
+<circle cx="106" cy="474" r="7.5" fill="#b85321" stroke="#ffffff" stroke-width="2"/>
+<circle cx="106" cy="474" r="4" fill="#04745b" />
+<circle cx="202" cy="346" r="7.5" fill="#b85321" stroke="#ffffff" stroke-width="2"/>
+<circle cx="298" cy="346" r="7.5" fill="#b85321" stroke="#ffffff" stroke-width="2"/>
+<circle cx="394" cy="346" r="7.5" fill="#b85321" stroke="#ffffff" stroke-width="2"/>
+<circle cx="490" cy="346" r="7.5" fill="#b85321" stroke="#ffffff" stroke-width="2"/>
+<circle cx="586" cy="346" r="7.5" fill="#b85321" stroke="#ffffff" stroke-width="2"/>
+<circle cx="682" cy="346" r="7.5" fill="#b85321" stroke="#ffffff" stroke-width="2"/>
+<text x="208" y="455.8" text-anchor="middle" font-size="22" font-weight="690" fill="#04745b" paint-order="stroke" stroke="#fafaf7" stroke-width="5">104</text>
+<text x="308" y="426.08" text-anchor="start" font-size="23" font-weight="700" fill="#04745b" paint-order="stroke" stroke="#fafaf7" stroke-width="5">106.4</text>
+<text x="106" y="522" text-anchor="middle" font-size="21" font-weight="500" fill="#526c7a">1</text>
+<text x="202" y="522" text-anchor="middle" font-size="21" font-weight="500" fill="#526c7a">2</text>
+<text x="298" y="522" text-anchor="middle" font-size="21" font-weight="500" fill="#526c7a">3</text>
+<text x="394" y="522" text-anchor="middle" font-size="21" font-weight="500" fill="#526c7a">4</text>
+<text x="490" y="522" text-anchor="middle" font-size="21" font-weight="500" fill="#526c7a">5</text>
+<text x="586" y="522" text-anchor="middle" font-size="21" font-weight="500" fill="#526c7a">6</text>
+<text x="682" y="522" text-anchor="middle" font-size="21" font-weight="500" fill="#526c7a">7</text>
+<text x="725" y="553" text-anchor="end" font-size="20" font-weight="600" fill="#526c7a">第几次测量</text>
+</g>
+</svg>

@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="594" viewBox="0 0 760 594" role="img" aria-labelledby="coin-walk-title coin-walk-desc">
+<title id="coin-walk-title">不知道落点，也能算出误差方差</title>
+<desc id="coin-walk-desc">每个小圆片代表一种等可能的走法。走一步有两种，每种概率二分之一。走两步有四种，其中两种正好回到 100 厘米。</desc>
+<g font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" stroke-linejoin="round" stroke-linecap="round" fill="#162e3b">
+<rect x="1" y="1" width="758" height="592" rx="14" fill="#fafaf7" stroke="#dbdfdb" stroke-width="1.4" opacity="1"/>
+<defs>
+<linearGradient id="bronze" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#efd6a8"/><stop offset="0.35" stop-color="#fff1cf"/><stop offset="0.7" stop-color="#f6d59b"/><stop offset="1" stop-color="#e2b169"/></linearGradient>
+<linearGradient id="brass" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#b8773b"/><stop offset="0.6" stop-color="#d29747"/><stop offset="1" stop-color="#995123"/></linearGradient>
+</defs>
+<text x="33" y="47" text-anchor="start" font-size="25" font-weight="660" fill="#162e3b">每个圆片代表一种走法</text>
+<text x="722" y="47" text-anchor="end" font-size="23" font-weight="600" fill="#2363a0">预测位置 100 厘米</text>
+<text x="33" y="98" text-anchor="start" font-size="23" font-weight="660" fill="#162e3b">走一步</text>
+<text x="722" y="98" text-anchor="end" font-size="22" font-weight="600" fill="#526c7a">方差 4 平方厘米</text>
+<rect x="37" y="193" width="686" height="28" rx="1" fill="#ecefe9" stroke="#dbdfdb" stroke-width="1.3" opacity="1"/>
+<path d="M37 193L723 193" stroke="#526c7a" stroke-width="1.6" fill="none"/>
+<path d="M75 193L75 211" stroke="#526c7a" stroke-width="1.5" fill="none"/>
+<path d="M105.5 193L105.5 201" stroke="#526c7a" stroke-width="1.5" fill="none"/>
+<path d="M136 193L136 211" stroke="#526c7a" stroke-width="1.5" fill="none"/>
+<text x="136" y="245" text-anchor="middle" font-size="22" font-weight="660" fill="#526c7a">96</text>
+<path d="M166.5 193L166.5 201" stroke="#526c7a" stroke-width="1.5" fill="none"/>
+<path d="M197 193L197 211" stroke="#526c7a" stroke-width="1.5" fill="none"/>
+<path d="M227.5 193L227.5 201" stroke="#526c7a" stroke-width="1.5" fill="none"/>
+<path d="M258 193L258 211" stroke="#526c7a" stroke-width="1.5" fill="none"/>
+<text x="258" y="245" text-anchor="middle" font-size="22" font-weight="660" fill="#526c7a">98</text>
+<path d="M288.5 193L288.5 201" stroke="#526c7a" stroke-width="1.5" fill="none"/>
+<path d="M319 193L319 211" stroke="#526c7a" stroke-width="1.5" fill="none"/>
+<path d="M349.5 193L349.5 201" stroke="#526c7a" stroke-width="1.5" fill="none"/>
+<path d="M380 193L380 211" stroke="#526c7a" stroke-width="1.5" fill="none"/>
+<text x="380" y="245" text-anchor="middle" font-size="22" font-weight="660" fill="#2363a0">100</text>
+<path d="M410.5 193L410.5 201" stroke="#526c7a" stroke-width="1.5" fill="none"/>
+<path d="M441 193L441 211" stroke="#526c7a" stroke-width="1.5" fill="none"/>
+<path d="M471.5 193L471.5 201" stroke="#526c7a" stroke-width="1.5" fill="none"/>
+<path d="M502 193L502 211" stroke="#526c7a" stroke-width="1.5" fill="none"/>
+<text x="502" y="245" text-anchor="middle" font-size="22" font-weight="660" fill="#526c7a">102</text>
+<path d="M532.5 193L532.5 201" stroke="#526c7a" stroke-width="1.5" fill="none"/>
+<path d="M563 193L563 211" stroke="#526c7a" stroke-width="1.5" fill="none"/>
+<path d="M593.5 193L593.5 201" stroke="#526c7a" stroke-width="1.5" fill="none"/>
+<path d="M624 193L624 211" stroke="#526c7a" stroke-width="1.5" fill="none"/>
+<text x="624" y="245" text-anchor="middle" font-size="22" font-weight="660" fill="#526c7a">104</text>
+<path d="M654.5 193L654.5 201" stroke="#526c7a" stroke-width="1.5" fill="none"/>
+<path d="M685 193L685 211" stroke="#526c7a" stroke-width="1.5" fill="none"/>
+<path d="M380 79L380 192" stroke="#2363a0" stroke-width="2.2" stroke-dasharray="6 6" fill="none"/>
+<circle cx="258" cy="158" r="31" fill="url(#brass)" stroke="#9a6429" stroke-width="1.2"/>
+<circle cx="258" cy="155" r="31" fill="url(#bronze)" stroke="#ab7030" stroke-width="1.5"/>
+<circle cx="258" cy="155" r="27" fill="none" stroke="#c19751" stroke-width="1.3"/>
+<text x="258" y="162" text-anchor="middle" font-size="21" font-weight="680" fill="#72471b">左</text>
+<text x="258" y="108" text-anchor="middle" font-size="21" font-weight="670" fill="#162e3b">1/2</text>
+<circle cx="502" cy="158" r="31" fill="url(#brass)" stroke="#9a6429" stroke-width="1.2"/>
+<circle cx="502" cy="155" r="31" fill="url(#bronze)" stroke="#ab7030" stroke-width="1.5"/>
+<circle cx="502" cy="155" r="27" fill="none" stroke="#c19751" stroke-width="1.3"/>
+<text x="502" y="162" text-anchor="middle" font-size="21" font-weight="680" fill="#72471b">右</text>
+<text x="502" y="108" text-anchor="middle" font-size="21" font-weight="670" fill="#162e3b">1/2</text>
+<path d="M29 278L731 278" stroke="#dbdfdb" stroke-width="1.5" fill="none"/>
+<text x="33" y="325" text-anchor="start" font-size="23" font-weight="660" fill="#162e3b">走两步</text>
+<text x="722" y="325" text-anchor="end" font-size="22" font-weight="600" fill="#526c7a">方差 8 平方厘米</text>
+<rect x="37" y="497" width="686" height="28" rx="1" fill="#ecefe9" stroke="#dbdfdb" stroke-width="1.3" opacity="1"/>
+<path d="M37 497L723 497" stroke="#526c7a" stroke-width="1.6" fill="none"/>
+<path d="M75 497L75 515" stroke="#526c7a" stroke-width="1.5" fill="none"/>
+<path d="M105.5 497L105.5 505" stroke="#526c7a" stroke-width="1.5" fill="none"/>
+<path d="M136 497L136 515" stroke="#526c7a" stroke-width="1.5" fill="none"/>
+<text x="136" y="549" text-anchor="middle" font-size="22" font-weight="660" fill="#526c7a">96</text>
+<path d="M166.5 497L166.5 505" stroke="#526c7a" stroke-width="1.5" fill="none"/>
+<path d="M197 497L197 515" stroke="#526c7a" stroke-width="1.5" fill="none"/>
+<path d="M227.5 497L227.5 505" stroke="#526c7a" stroke-width="1.5" fill="none"/>
+<path d="M258 497L258 515" stroke="#526c7a" stroke-width="1.5" fill="none"/>
+<text x="258" y="549" text-anchor="middle" font-size="22" font-weight="660" fill="#526c7a">98</text>
+<path d="M288.5 497L288.5 505" stroke="#526c7a" stroke-width="1.5" fill="none"/>
+<path d="M319 497L319 515" stroke="#526c7a" stroke-width="1.5" fill="none"/>
+<path d="M349.5 497L349.5 505" stroke="#526c7a" stroke-width="1.5" fill="none"/>
+<path d="M380 497L380 515" stroke="#526c7a" stroke-width="1.5" fill="none"/>
+<text x="380" y="549" text-anchor="middle" font-size="22" font-weight="660" fill="#2363a0">100</text>
+<path d="M410.5 497L410.5 505" stroke="#526c7a" stroke-width="1.5" fill="none"/>
+<path d="M441 497L441 515" stroke="#526c7a" stroke-width="1.5" fill="none"/>
+<path d="M471.5 497L471.5 505" stroke="#526c7a" stroke-width="1.5" fill="none"/>
+<path d="M502 497L502 515" stroke="#526c7a" stroke-width="1.5" fill="none"/>
+<text x="502" y="549" text-anchor="middle" font-size="22" font-weight="660" fill="#526c7a">102</text>
+<path d="M532.5 497L532.5 505" stroke="#526c7a" stroke-width="1.5" fill="none"/>
+<path d="M563 497L563 515" stroke="#526c7a" stroke-width="1.5" fill="none"/>
+<path d="M593.5 497L593.5 505" stroke="#526c7a" stroke-width="1.5" fill="none"/>
+<path d="M624 497L624 515" stroke="#526c7a" stroke-width="1.5" fill="none"/>
+<text x="624" y="549" text-anchor="middle" font-size="22" font-weight="660" fill="#526c7a">104</text>
+<path d="M654.5 497L654.5 505" stroke="#526c7a" stroke-width="1.5" fill="none"/>
+<path d="M685 497L685 515" stroke="#526c7a" stroke-width="1.5" fill="none"/>
+<path d="M380 335L380 500" stroke="#2363a0" stroke-width="2.2" stroke-dasharray="6 6" fill="none"/>
+<circle cx="136" cy="462" r="31" fill="url(#brass)" stroke="#9a6429" stroke-width="1.2"/>
+<circle cx="136" cy="459" r="31" fill="url(#bronze)" stroke="#ab7030" stroke-width="1.5"/>
+<circle cx="136" cy="459" r="27" fill="none" stroke="#c19751" stroke-width="1.3"/>
+<text x="136" y="466" text-anchor="middle" font-size="21" font-weight="680" fill="#72471b">左左</text>
+<text x="136" y="411" text-anchor="middle" font-size="22" font-weight="680" fill="#162e3b" paint-order="stroke" stroke="#fafaf7" stroke-width="5">1/4</text>
+<circle cx="380" cy="462" r="31" fill="url(#brass)" stroke="#9a6429" stroke-width="1.2"/>
+<circle cx="380" cy="459" r="31" fill="url(#bronze)" stroke="#ab7030" stroke-width="1.5"/>
+<circle cx="380" cy="459" r="27" fill="none" stroke="#c19751" stroke-width="1.3"/>
+<text x="380" y="466" text-anchor="middle" font-size="21" font-weight="680" fill="#72471b">左右</text>
+<circle cx="380" cy="391" r="31" fill="url(#brass)" stroke="#9a6429" stroke-width="1.2"/>
+<circle cx="380" cy="388" r="31" fill="url(#bronze)" stroke="#ab7030" stroke-width="1.5"/>
+<circle cx="380" cy="388" r="27" fill="none" stroke="#c19751" stroke-width="1.3"/>
+<text x="380" y="395" text-anchor="middle" font-size="21" font-weight="680" fill="#72471b">右左</text>
+<text x="380" y="340" text-anchor="middle" font-size="22" font-weight="680" fill="#162e3b" paint-order="stroke" stroke="#fafaf7" stroke-width="5">2/4</text>
+<circle cx="624" cy="462" r="31" fill="url(#brass)" stroke="#9a6429" stroke-width="1.2"/>
+<circle cx="624" cy="459" r="31" fill="url(#bronze)" stroke="#ab7030" stroke-width="1.5"/>
+<circle cx="624" cy="459" r="27" fill="none" stroke="#c19751" stroke-width="1.3"/>
+<text x="624" y="466" text-anchor="middle" font-size="21" font-weight="680" fill="#72471b">右右</text>
+<text x="624" y="411" text-anchor="middle" font-size="22" font-weight="680" fill="#162e3b" paint-order="stroke" stroke="#fafaf7" stroke-width="5">1/4</text>
+<text x="720" y="578" text-anchor="end" font-size="20" font-weight="600" fill="#526c7a">终点位置（厘米）</text>
+</g>
+</svg>
