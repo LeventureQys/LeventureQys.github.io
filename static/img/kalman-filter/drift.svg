@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="436" viewBox="0 0 760 436" role="img" aria-labelledby="drift-title drift-desc">
+<title id="drift-title">不看测量的五个间隔</title>
+<desc id="drift-desc">位置预测保持在 100 厘米。每个间隔加入 4 平方厘米的过程噪声方差，带子的半宽为相应标准差。</desc>
+<g font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" stroke-linejoin="round" stroke-linecap="round" fill="#152f40">
+<rect x="1" y="1" width="758" height="434" rx="14" fill="#f7faf9" stroke="#d1dfe1" stroke-width="1.4" opacity="1"/>
+<text x="32" y="45" text-anchor="start" font-size="26" font-weight="690" fill="#152f40">遮住仪器，位置预测不变</text>
+<text x="726" y="45" text-anchor="end" font-size="20" font-weight="520" fill="#526c7a">位置（厘米）</text>
+<path d="M75 356L721 356" stroke="#d1dfe1" stroke-width="1.5" fill="none"/>
+<text x="62" y="363" text-anchor="end" font-size="20" font-weight="500" fill="#526c7a">94</text>
+<path d="M75 308L721 308" stroke="#d1dfe1" stroke-width="1.5" fill="none"/>
+<text x="62" y="315" text-anchor="end" font-size="20" font-weight="500" fill="#526c7a">96</text>
+<path d="M75 260L721 260" stroke="#d1dfe1" stroke-width="1.5" fill="none"/>
+<text x="62" y="267" text-anchor="end" font-size="20" font-weight="500" fill="#526c7a">98</text>
+<path d="M75 212L721 212" stroke="#d1dfe1" stroke-width="1.5" fill="none"/>
+<text x="62" y="219" text-anchor="end" font-size="20" font-weight="500" fill="#526c7a">100</text>
+<path d="M75 164L721 164" stroke="#d1dfe1" stroke-width="1.5" fill="none"/>
+<text x="62" y="171" text-anchor="end" font-size="20" font-weight="500" fill="#526c7a">102</text>
+<path d="M75 116L721 116" stroke="#d1dfe1" stroke-width="1.5" fill="none"/>
+<text x="62" y="123" text-anchor="end" font-size="20" font-weight="500" fill="#526c7a">104</text>
+<path d="M75 68L721 68" stroke="#d1dfe1" stroke-width="1.5" fill="none"/>
+<text x="62" y="75" text-anchor="end" font-size="20" font-weight="500" fill="#526c7a">106</text>
+<path d="M112,164 218,144.12 324,128.86 430,116 536,104.67 642,94.42 642,329.58 536,319.33 430,308 324,295.14 218,279.88 112,260Z" fill="#c9e3fb"  opacity="0.72"/>
+<path d="M112,164 218,144.12 324,128.86 430,116 536,104.67 642,94.42" fill="none" stroke="#1a66b0" stroke-width="2.5" opacity="1"/>
+<path d="M112,260 218,279.88 324,295.14 430,308 536,319.33 642,329.58" fill="none" stroke="#1a66b0" stroke-width="2.5" opacity="1"/>
+<path d="M112 164L112 260" stroke="#1a66b0" stroke-width="1.6" stroke-dasharray="4 6" fill="none"/>
+<circle cx="112" cy="164" r="4" fill="#1a66b0" />
+<circle cx="112" cy="260" r="4" fill="#1a66b0" />
+<text x="112" y="386" text-anchor="middle" font-size="20" font-weight="500" fill="#526c7a">0</text>
+<path d="M218 144.12L218 279.88" stroke="#1a66b0" stroke-width="1.6" stroke-dasharray="4 6" fill="none"/>
+<circle cx="218" cy="144.12" r="4" fill="#1a66b0" />
+<circle cx="218" cy="279.88" r="4" fill="#1a66b0" />
+<text x="218" y="386" text-anchor="middle" font-size="20" font-weight="500" fill="#526c7a">1</text>
+<path d="M324 128.86L324 295.14" stroke="#1a66b0" stroke-width="1.6" stroke-dasharray="4 6" fill="none"/>
+<circle cx="324" cy="128.86" r="4" fill="#1a66b0" />
+<circle cx="324" cy="295.14" r="4" fill="#1a66b0" />
+<text x="324" y="386" text-anchor="middle" font-size="20" font-weight="500" fill="#526c7a">2</text>
+<path d="M430 116L430 308" stroke="#1a66b0" stroke-width="1.6" stroke-dasharray="4 6" fill="none"/>
+<circle cx="430" cy="116" r="4" fill="#1a66b0" />
+<circle cx="430" cy="308" r="4" fill="#1a66b0" />
+<text x="430" y="386" text-anchor="middle" font-size="20" font-weight="500" fill="#526c7a">3</text>
+<path d="M536 104.67L536 319.33" stroke="#1a66b0" stroke-width="1.6" stroke-dasharray="4 6" fill="none"/>
+<circle cx="536" cy="104.67" r="4" fill="#1a66b0" />
+<circle cx="536" cy="319.33" r="4" fill="#1a66b0" />
+<text x="536" y="386" text-anchor="middle" font-size="20" font-weight="500" fill="#526c7a">4</text>
+<path d="M642 94.42L642 329.58" stroke="#1a66b0" stroke-width="1.6" stroke-dasharray="4 6" fill="none"/>
+<circle cx="642" cy="94.42" r="4" fill="#1a66b0" />
+<circle cx="642" cy="329.58" r="4" fill="#1a66b0" />
+<text x="642" y="386" text-anchor="middle" font-size="20" font-weight="500" fill="#526c7a">5</text>
+<path d="M76 212L721 212" stroke="#1a66b0" stroke-width="3.8" fill="none"/>
+<circle cx="112" cy="212" r="6" fill="#1a66b0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="218" cy="212" r="6" fill="#1a66b0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="324" cy="212" r="6" fill="#1a66b0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="430" cy="212" r="6" fill="#1a66b0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="536" cy="212" r="6" fill="#1a66b0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="642" cy="212" r="6" fill="#1a66b0" stroke="#ffffff" stroke-width="2"/>
+<text x="374" y="193" text-anchor="middle" font-size="23" font-weight="650" fill="#1a66b0">预测 100</text>
+<text x="112" y="148" text-anchor="middle" font-size="23" font-weight="650" fill="#1a66b0">±2.00</text>
+<text x="642" y="81" text-anchor="middle" font-size="23" font-weight="650" fill="#1a66b0">±4.90</text>
+<text x="299" y="97" text-anchor="middle" font-size="20" font-weight="560" fill="#526c7a">一个标准差</text>
+<path d="M295 106L295 212" stroke="#526c7a" stroke-width="1.6" fill="none"/>
+<path d="M288 133L302 133" stroke="#526c7a" stroke-width="1.7" fill="none"/>
+<path d="M288 212L302 212" stroke="#526c7a" stroke-width="1.7" fill="none"/>
+<text x="719" y="420" text-anchor="end" font-size="19" font-weight="500" fill="#526c7a">经过的采样间隔数</text>
+</g>
+</svg>

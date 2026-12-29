@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="465" viewBox="0 0 760 465" role="img" aria-labelledby="settling-title settling-desc">
+<title id="settling-title">从不同的初值出发，K 都会靠近 0.390</title>
+<desc id="settling-desc">每轮预测增加方差 4，测量方差为 16。比较初始方差 100 和 1 的增益。</desc>
+<g font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" stroke-linejoin="round" stroke-linecap="round" fill="#152f40">
+<rect x="1" y="1" width="758" height="463" rx="14" fill="#f7faf9" stroke="#d1dfe1" stroke-width="1.4" opacity="1"/>
+<text x="32" y="45" text-anchor="start" font-size="26" font-weight="690" fill="#152f40">对起点越没把握，第一步越信仪器</text>
+<path d="M83 82L115 82" stroke="#1a66b0" stroke-width="4.5" fill="none"/>
+<text x="124" y="89" text-anchor="start" font-size="21" font-weight="620" fill="#1a66b0">初始方差 100</text>
+<path d="M376 82L408 82" stroke="#7b46a8" stroke-width="4.5" fill="none"/>
+<text x="417" y="89" text-anchor="start" font-size="21" font-weight="620" fill="#7b46a8">初始方差 1</text>
+<path d="M81 373.8L711 373.8" stroke="#d1dfe1" stroke-width="1.5" fill="none"/>
+<text x="68" y="380.8" text-anchor="end" font-size="20" font-weight="500" fill="#526c7a">0.2</text>
+<path d="M81 305.6L711 305.6" stroke="#d1dfe1" stroke-width="1.5" fill="none"/>
+<text x="68" y="312.6" text-anchor="end" font-size="20" font-weight="500" fill="#526c7a">0.4</text>
+<path d="M81 237.4L711 237.4" stroke="#d1dfe1" stroke-width="1.5" fill="none"/>
+<text x="68" y="244.4" text-anchor="end" font-size="20" font-weight="500" fill="#526c7a">0.6</text>
+<path d="M81 169.2L711 169.2" stroke="#d1dfe1" stroke-width="1.5" fill="none"/>
+<text x="68" y="176.2" text-anchor="end" font-size="20" font-weight="500" fill="#526c7a">0.8</text>
+<text x="41" y="126" text-anchor="middle" font-size="22" font-weight="650" fill="#152f40">K</text>
+<text x="98" y="408" text-anchor="middle" font-size="20" font-weight="500" fill="#526c7a">1</text>
+<text x="183" y="408" text-anchor="middle" font-size="20" font-weight="500" fill="#526c7a">2</text>
+<text x="268" y="408" text-anchor="middle" font-size="20" font-weight="500" fill="#526c7a">3</text>
+<text x="353" y="408" text-anchor="middle" font-size="20" font-weight="500" fill="#526c7a">4</text>
+<text x="438" y="408" text-anchor="middle" font-size="20" font-weight="500" fill="#526c7a">5</text>
+<text x="523" y="408" text-anchor="middle" font-size="20" font-weight="500" fill="#526c7a">6</text>
+<text x="608" y="408" text-anchor="middle" font-size="20" font-weight="500" fill="#526c7a">7</text>
+<text x="693" y="408" text-anchor="middle" font-size="20" font-weight="500" fill="#526c7a">8</text>
+<path d="M81 308.88L719 308.88" stroke="#02785e" stroke-width="2" stroke-dasharray="6 5" fill="none"/>
+<path d="M98,146.47 183,262.1 268,292.84 353,303.08 438,306.75 523,308.09 608,308.58 693,308.77" fill="none" stroke="#1a66b0" stroke-width="3.5" opacity="1"/>
+<circle cx="98" cy="146.47" r="6.5" fill="#1a66b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="183" cy="262.1" r="6.5" fill="#1a66b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="268" cy="292.84" r="6.5" fill="#1a66b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="353" cy="303.08" r="6.5" fill="#1a66b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="438" cy="306.75" r="6.5" fill="#1a66b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="523" cy="308.09" r="6.5" fill="#1a66b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="608" cy="308.58" r="6.5" fill="#1a66b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="693" cy="308.77" r="6.5" fill="#1a66b0" stroke="#ffffff" stroke-width="1.5"/>
+<path d="M98,360.81 183,330.15 268,317.1 353,311.98 438,310.04 523,309.31 608,309.04 693,308.94" fill="none" stroke="#7b46a8" stroke-width="3.5" opacity="1"/>
+<circle cx="98" cy="360.81" r="4.7" fill="#7b46a8" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="183" cy="330.15" r="4.7" fill="#7b46a8" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="268" cy="317.1" r="4.7" fill="#7b46a8" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="353" cy="311.98" r="4.7" fill="#7b46a8" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="438" cy="310.04" r="4.7" fill="#7b46a8" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="523" cy="309.31" r="4.7" fill="#7b46a8" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="608" cy="309.04" r="4.7" fill="#7b46a8" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="693" cy="308.94" r="4.7" fill="#7b46a8" stroke="#ffffff" stroke-width="1.5"/>
+<text x="122" y="148" text-anchor="start" font-size="22" font-weight="680" fill="#1a66b0">0.867</text>
+<text x="120" y="377" text-anchor="start" font-size="22" font-weight="680" fill="#7b46a8" paint-order="stroke" stroke="#f7faf9" stroke-width="6">0.238</text>
+<text x="690" y="288" text-anchor="end" font-size="22" font-weight="660" fill="#02785e" paint-order="stroke" stroke="#f7faf9" stroke-width="5">稳态 0.390</text>
+<text x="719" y="440" text-anchor="end" font-size="20" font-weight="520" fill="#526c7a">更新次数</text>
+</g>
+</svg>

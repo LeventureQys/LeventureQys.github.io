@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="428" viewBox="0 0 760 428" role="img" aria-labelledby="slope-title slope-desc">
+<title id="slope-title">速度估低一点，距离会少算多少？</title>
+<desc id="slope-desc">同样从 100 厘米出发，以每秒 20、40、60 厘米的速度远离，0.1 秒后分别在 102、104、106 厘米。</desc>
+<g font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" stroke-linejoin="round" stroke-linecap="round" fill="#152f40">
+<rect x="1" y="1" width="758" height="426" rx="14" fill="#f7faf9" stroke="#d1dfe1" stroke-width="1.4" opacity="1"/>
+<text x="34" y="45" text-anchor="start" font-size="22" font-weight="560" fill="#526c7a">距离（厘米）</text>
+<path d="M82 343L536 343" stroke="#d1dfe1" stroke-width="1.5" fill="none"/>
+<text x="69" y="350" text-anchor="end" font-size="20" font-weight="500" fill="#526c7a">100</text>
+<path d="M82 259L536 259" stroke="#d1dfe1" stroke-width="1.5" fill="none"/>
+<text x="69" y="266" text-anchor="end" font-size="20" font-weight="500" fill="#526c7a">102</text>
+<path d="M82 175L536 175" stroke="#d1dfe1" stroke-width="1.5" fill="none"/>
+<text x="69" y="182" text-anchor="end" font-size="20" font-weight="500" fill="#526c7a">104</text>
+<path d="M82 91L536 91" stroke="#d1dfe1" stroke-width="1.5" fill="none"/>
+<text x="69" y="98" text-anchor="end" font-size="20" font-weight="500" fill="#526c7a">106</text>
+<path d="M100 92L100 343" stroke="#839da7" stroke-width="1.4" stroke-dasharray="5 5" fill="none"/>
+<text x="100" y="377" text-anchor="middle" font-size="21" font-weight="500" fill="#526c7a">0</text>
+<path d="M305 92L305 343" stroke="#839da7" stroke-width="1.4" stroke-dasharray="5 5" fill="none"/>
+<text x="305" y="377" text-anchor="middle" font-size="21" font-weight="500" fill="#526c7a">0.05</text>
+<path d="M510 92L510 343" stroke="#839da7" stroke-width="1.4" stroke-dasharray="5 5" fill="none"/>
+<text x="510" y="377" text-anchor="middle" font-size="21" font-weight="500" fill="#526c7a">0.1</text>
+<path d="M100 343L510 259" stroke="#7b46a8" stroke-width="4" fill="none"/>
+<circle cx="510" cy="259" r="7" fill="#7b46a8" stroke="#ffffff" stroke-width="2"/>
+<text x="548" y="269" text-anchor="start" font-size="25" font-weight="700" fill="#7b46a8">102 厘米</text>
+<text x="550" y="236" text-anchor="start" font-size="20" font-weight="560" fill="#7b46a8">20 厘米/秒</text>
+<path d="M100 343L510 175" stroke="#1a66b0" stroke-width="4" fill="none"/>
+<circle cx="510" cy="175" r="7" fill="#1a66b0" stroke="#ffffff" stroke-width="2"/>
+<text x="548" y="185" text-anchor="start" font-size="25" font-weight="700" fill="#1a66b0">104 厘米</text>
+<text x="550" y="152" text-anchor="start" font-size="20" font-weight="560" fill="#1a66b0">40 厘米/秒</text>
+<path d="M100 343L510 91" stroke="#02785e" stroke-width="4" fill="none"/>
+<circle cx="510" cy="91" r="7" fill="#02785e" stroke="#ffffff" stroke-width="2"/>
+<text x="548" y="101" text-anchor="start" font-size="25" font-weight="700" fill="#02785e">106 厘米</text>
+<text x="550" y="68" text-anchor="start" font-size="20" font-weight="560" fill="#02785e">60 厘米/秒</text>
+<circle cx="100" cy="343" r="7.5" fill="#152f40" stroke="#ffffff" stroke-width="2"/>
+<text x="717" y="403" text-anchor="end" font-size="20" font-weight="550" fill="#526c7a">经过时间（秒）</text>
+</g>
+</svg>

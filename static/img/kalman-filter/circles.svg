@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="501" viewBox="0 0 760 501" role="img" aria-labelledby="circles-title circles-desc">
+<title id="circles-title">同样的距离，可能在什么位置？</title>
+<desc id="circles-desc">A 和 B 相距 5 米。蓝圈半径 3 米，橙圈半径 4 米，两交点分别在连线两侧。绿圈以 C 为圆心，半径 2 米，只经过上方交点。</desc>
+<g font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" stroke-linejoin="round" stroke-linecap="round" fill="#152f40">
+<rect x="1" y="1" width="758" height="499" rx="14" fill="#f7faf9" stroke="#d1dfe1" stroke-width="1.4" opacity="1"/>
+<path d="M71 32L71 467" stroke="#e6efef" stroke-width="1" fill="none"/>
+<path d="M113 32L113 467" stroke="#e6efef" stroke-width="1" fill="none"/>
+<path d="M155 32L155 467" stroke="#e6efef" stroke-width="1" fill="none"/>
+<path d="M197 32L197 467" stroke="#e6efef" stroke-width="1" fill="none"/>
+<path d="M239 32L239 467" stroke="#e6efef" stroke-width="1" fill="none"/>
+<path d="M281 32L281 467" stroke="#e6efef" stroke-width="1" fill="none"/>
+<path d="M323 32L323 467" stroke="#e6efef" stroke-width="1" fill="none"/>
+<path d="M365 32L365 467" stroke="#e6efef" stroke-width="1" fill="none"/>
+<path d="M407 32L407 467" stroke="#e6efef" stroke-width="1" fill="none"/>
+<path d="M449 32L449 467" stroke="#e6efef" stroke-width="1" fill="none"/>
+<path d="M491 32L491 467" stroke="#e6efef" stroke-width="1" fill="none"/>
+<path d="M533 32L533 467" stroke="#e6efef" stroke-width="1" fill="none"/>
+<path d="M575 32L575 467" stroke="#e6efef" stroke-width="1" fill="none"/>
+<path d="M617 32L617 467" stroke="#e6efef" stroke-width="1" fill="none"/>
+<path d="M659 32L659 467" stroke="#e6efef" stroke-width="1" fill="none"/>
+<path d="M701 32L701 467" stroke="#e6efef" stroke-width="1" fill="none"/>
+<path d="M41 416L716 416" stroke="#e6efef" stroke-width="1" fill="none"/>
+<path d="M41 374L716 374" stroke="#e6efef" stroke-width="1" fill="none"/>
+<path d="M41 332L716 332" stroke="#e6efef" stroke-width="1" fill="none"/>
+<path d="M41 290L716 290" stroke="#e6efef" stroke-width="1" fill="none"/>
+<path d="M41 248L716 248" stroke="#e6efef" stroke-width="1" fill="none"/>
+<path d="M41 206L716 206" stroke="#e6efef" stroke-width="1" fill="none"/>
+<path d="M41 164L716 164" stroke="#e6efef" stroke-width="1" fill="none"/>
+<path d="M41 122L716 122" stroke="#e6efef" stroke-width="1" fill="none"/>
+<path d="M41 80L716 80" stroke="#e6efef" stroke-width="1" fill="none"/>
+<circle cx="239" cy="290" r="126" fill="#1a66b0" fill-opacity="0.055" stroke="#1a66b0" stroke-width="3.1"/>
+<circle cx="449" cy="290" r="168" fill="#c25b12" fill-opacity="0.06" stroke="#c25b12" stroke-width="3.1"/>
+<circle cx="314.6" cy="105.2" r="84" fill="#02785e" fill-opacity="0.086" stroke="#02785e" stroke-width="3.1"/>
+<path d="M239 290L449 290" stroke="#526c7a" stroke-width="1.9" stroke-dasharray="6 6" fill="none"/>
+<text x="327.2" y="320" text-anchor="middle" font-size="21" font-weight="620" fill="#526c7a" paint-order="stroke" stroke="#f7faf9" stroke-width="5">5 米</text>
+<path d="M239 290L314.6 189.2" stroke="#1a66b0" stroke-width="3.1" fill="none"/>
+<path d="M239 290L314.6 390.8" stroke="#1a66b0" stroke-width="1.9" stroke-dasharray="6 6" fill="none"/>
+<circle cx="239" cy="290" r="9" fill="#1a66b0" stroke="#ffffff" stroke-width="2"/>
+<text x="216" y="298" text-anchor="middle" font-size="25" font-weight="700" fill="#1a66b0" paint-order="stroke" stroke="#f7faf9" stroke-width="5">A</text>
+<path d="M449 290L314.6 189.2" stroke="#c25b12" stroke-width="3.1" fill="none"/>
+<path d="M449 290L314.6 390.8" stroke="#c25b12" stroke-width="1.9" stroke-dasharray="6 6" fill="none"/>
+<circle cx="449" cy="290" r="9" fill="#c25b12" stroke="#ffffff" stroke-width="2"/>
+<text x="473" y="298" text-anchor="middle" font-size="25" font-weight="700" fill="#c25b12" paint-order="stroke" stroke="#f7faf9" stroke-width="5">B</text>
+<path d="M314.6 105.2L314.6 189.2" stroke="#02785e" stroke-width="3.1" fill="none"/>
+<circle cx="314.6" cy="105.2" r="9" fill="#02785e" stroke="#ffffff" stroke-width="2"/>
+<text x="338.6" y="113.2" text-anchor="middle" font-size="25" font-weight="700" fill="#02785e" paint-order="stroke" stroke="#f7faf9" stroke-width="5">C</text>
+<text x="260.84" y="231.2" text-anchor="middle" font-size="23" font-weight="680" fill="#1a66b0" paint-order="stroke" stroke="#f7faf9" stroke-width="6">3 米</text>
+<text x="390.2" y="224.9" text-anchor="middle" font-size="23" font-weight="680" fill="#c25b12" paint-order="stroke" stroke="#f7faf9" stroke-width="6">4 米</text>
+<text x="299.6" y="154.2" text-anchor="end" font-size="22" font-weight="680" fill="#02785e" paint-order="stroke" stroke="#f7faf9" stroke-width="6">2 米</text>
+<path d="M304.1,189.2 314.6,178.7 325.1,189.2 314.6,199.7Z" fill="#152f40" stroke="#ffffff" stroke-width="1.7" opacity="1"/>
+<path d="M304.1,390.8 314.6,380.3 325.1,390.8 314.6,401.3Z" fill="#152f40" stroke="#ffffff" stroke-width="1.7" opacity="1"/>
+<path d="M326.6,185.2 425,72 463,72" fill="none" stroke="#152f40" stroke-width="1.7" opacity="1"/>
+<text x="475" y="80" text-anchor="start" font-size="22" font-weight="660" fill="#152f40" paint-order="stroke" stroke="#f7faf9" stroke-width="6">符合三个读数</text>
+<path d="M326.6,390.8 424,390.8" fill="none" stroke="#152f40" stroke-width="1.7" opacity="1"/>
+<text x="437" y="398.8" text-anchor="start" font-size="21" font-weight="640" fill="#152f40" paint-order="stroke" stroke="#f7faf9" stroke-width="6">也符合 A、B</text>
+</g>
+</svg>

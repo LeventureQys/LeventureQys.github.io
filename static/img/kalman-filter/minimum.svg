@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="436" viewBox="0 0 760 436" role="img" aria-labelledby="minimum-title minimum-desc">
+<title id="minimum-title">哪个 K 能让误差方差最小？</title>
+<desc id="minimum-desc">横轴为增益，纵轴为融合后的误差方差，单位平方厘米。最小值是 K 等于 0.2 时的 3.2 平方厘米。</desc>
+<g font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" stroke-linejoin="round" stroke-linecap="round" fill="#152f40">
+<rect x="1" y="1" width="758" height="434" rx="14" fill="#f7faf9" stroke="#d1dfe1" stroke-width="1.4" opacity="1"/>
+<text x="32" y="45" text-anchor="start" font-size="26" font-weight="690" fill="#152f40">把每一种比例都试一遍</text>
+<text x="726" y="45" text-anchor="end" font-size="20" font-weight="520" fill="#526c7a">误差方差（平方厘米）</text>
+<path d="M80 366L705 366" stroke="#d1dfe1" stroke-width="1.5" fill="none"/>
+<text x="67" y="373" text-anchor="end" font-size="20" font-weight="500" fill="#526c7a">0</text>
+<path d="M80 298L705 298" stroke="#d1dfe1" stroke-width="1.5" fill="none"/>
+<text x="67" y="305" text-anchor="end" font-size="20" font-weight="500" fill="#526c7a">4</text>
+<path d="M80 230L705 230" stroke="#d1dfe1" stroke-width="1.5" fill="none"/>
+<text x="67" y="237" text-anchor="end" font-size="20" font-weight="500" fill="#526c7a">8</text>
+<path d="M80 162L705 162" stroke="#d1dfe1" stroke-width="1.5" fill="none"/>
+<text x="67" y="169" text-anchor="end" font-size="20" font-weight="500" fill="#526c7a">12</text>
+<path d="M80 94L705 94" stroke="#d1dfe1" stroke-width="1.5" fill="none"/>
+<text x="67" y="101" text-anchor="end" font-size="20" font-weight="500" fill="#526c7a">16</text>
+<path d="M82 366L82 372" stroke="#526c7a" stroke-width="1.8" fill="none"/>
+<text x="82" y="399" text-anchor="middle" font-size="21" font-weight="480" fill="#526c7a">0</text>
+<path d="M202.6 366L202.6 372" stroke="#526c7a" stroke-width="1.8" fill="none"/>
+<text x="202.6" y="399" text-anchor="middle" font-size="21" font-weight="640" fill="#02785e">0.2</text>
+<path d="M323.2 366L323.2 372" stroke="#526c7a" stroke-width="1.8" fill="none"/>
+<text x="323.2" y="399" text-anchor="middle" font-size="21" font-weight="480" fill="#526c7a">0.4</text>
+<path d="M383.5 366L383.5 372" stroke="#526c7a" stroke-width="1.8" fill="none"/>
+<text x="383.5" y="399" text-anchor="middle" font-size="21" font-weight="480" fill="#526c7a">0.5</text>
+<path d="M443.8 366L443.8 372" stroke="#526c7a" stroke-width="1.8" fill="none"/>
+<text x="443.8" y="399" text-anchor="middle" font-size="21" font-weight="480" fill="#526c7a">0.6</text>
+<path d="M564.4 366L564.4 372" stroke="#526c7a" stroke-width="1.8" fill="none"/>
+<text x="564.4" y="399" text-anchor="middle" font-size="21" font-weight="480" fill="#526c7a">0.8</text>
+<path d="M685 366L685 372" stroke="#526c7a" stroke-width="1.8" fill="none"/>
+<text x="685" y="399" text-anchor="middle" font-size="21" font-weight="480" fill="#526c7a">1</text>
+<text x="725" y="399" text-anchor="middle" font-size="23" font-weight="640" fill="#152f40">K</text>
+<path d="M82,366 82,298 88.03,299.33 94.06,300.58 100.09,301.77 106.12,302.9 112.15,303.95 118.18,304.94 124.21,305.85 130.24,306.7 136.27,307.49 142.3,308.2 148.33,308.85 154.36,309.42 160.39,309.93 166.42,310.38 172.45,310.75 178.48,311.06 184.51,311.29 190.54,311.46 196.57,311.57 202.6,311.6 208.63,311.57 214.66,311.46 220.69,311.29 226.72,311.06 232.75,310.75 238.78,310.38 244.81,309.93 250.84,309.42 256.87,308.85 262.9,308.2 268.93,307.49 274.96,306.7 280.99,305.85 287.02,304.94 293.05,303.95 299.08,302.9 305.11,301.77 311.14,300.58 317.17,299.33 323.2,298 329.23,296.61 335.26,295.14 341.29,293.61 347.32,292.02 353.35,290.35 359.38,288.62 365.41,286.81 371.44,284.94 377.47,283.01 383.5,281 389.53,278.93 395.56,276.78 401.59,274.57 407.62,272.3 413.65,269.95 419.68,267.54 425.71,265.05 431.74,262.5 437.77,259.89 443.8,257.2 449.83,254.45 455.86,251.62 461.89,248.73 467.92,245.78 473.95,242.75 479.98,239.66 486.01,236.49 492.04,233.26 498.07,229.97 504.1,226.6 510.13,223.17 516.16,219.66 522.19,216.09 528.22,212.46 534.25,208.75 540.28,204.98 546.31,201.13 552.34,197.22 558.37,193.25 564.4,189.2 570.43,185.09 576.46,180.9 582.49,176.65 588.52,172.34 594.55,167.95 600.58,163.5 606.61,158.97 612.64,154.38 618.67,149.73 624.7,145 630.73,140.21 636.76,135.34 642.79,130.41 648.82,125.42 654.85,120.35 660.88,115.22 666.91,110.01 672.94,104.74 678.97,99.41 685,94 685,366Z" fill="#1a66b0"  opacity="0.065"/>
+<path d="M82,298 88.03,299.33 94.06,300.58 100.09,301.77 106.12,302.9 112.15,303.95 118.18,304.94 124.21,305.85 130.24,306.7 136.27,307.49 142.3,308.2 148.33,308.85 154.36,309.42 160.39,309.93 166.42,310.38 172.45,310.75 178.48,311.06 184.51,311.29 190.54,311.46 196.57,311.57 202.6,311.6 208.63,311.57 214.66,311.46 220.69,311.29 226.72,311.06 232.75,310.75 238.78,310.38 244.81,309.93 250.84,309.42 256.87,308.85 262.9,308.2 268.93,307.49 274.96,306.7 280.99,305.85 287.02,304.94 293.05,303.95 299.08,302.9 305.11,301.77 311.14,300.58 317.17,299.33 323.2,298 329.23,296.61 335.26,295.14 341.29,293.61 347.32,292.02 353.35,290.35 359.38,288.62 365.41,286.81 371.44,284.94 377.47,283.01 383.5,281 389.53,278.93 395.56,276.78 401.59,274.57 407.62,272.3 413.65,269.95 419.68,267.54 425.71,265.05 431.74,262.5 437.77,259.89 443.8,257.2 449.83,254.45 455.86,251.62 461.89,248.73 467.92,245.78 473.95,242.75 479.98,239.66 486.01,236.49 492.04,233.26 498.07,229.97 504.1,226.6 510.13,223.17 516.16,219.66 522.19,216.09 528.22,212.46 534.25,208.75 540.28,204.98 546.31,201.13 552.34,197.22 558.37,193.25 564.4,189.2 570.43,185.09 576.46,180.9 582.49,176.65 588.52,172.34 594.55,167.95 600.58,163.5 606.61,158.97 612.64,154.38 618.67,149.73 624.7,145 630.73,140.21 636.76,135.34 642.79,130.41 648.82,125.42 654.85,120.35 660.88,115.22 666.91,110.01 672.94,104.74 678.97,99.41 685,94" fill="none" stroke="#1a66b0" stroke-width="4" opacity="1"/>
+<path d="M82 298L82 365" stroke="#1a66b0" stroke-width="1.7" stroke-dasharray="4 4" fill="none"/>
+<text x="89" y="269" text-anchor="middle" font-size="24" font-weight="680" fill="#1a66b0" paint-order="stroke" stroke="#f7faf9" stroke-width="7">4</text>
+<circle cx="82" cy="298" r="7" fill="#1a66b0" stroke="#ffffff" stroke-width="2"/>
+<path d="M202.6 311.6L202.6 365" stroke="#02785e" stroke-width="1.7" stroke-dasharray="4 4" fill="none"/>
+<path d="M202.6 301.6L202.6 241" stroke="#02785e" stroke-width="2.1" fill="none"/>
+<text x="205" y="229" text-anchor="middle" font-size="24" font-weight="680" fill="#02785e" paint-order="stroke" stroke="#f7faf9" stroke-width="7">最低 3.2</text>
+<circle cx="202.6" cy="311.6" r="9" fill="#02785e" stroke="#ffffff" stroke-width="2"/>
+<path d="M383.5 281L383.5 365" stroke="#7b46a8" stroke-width="1.7" stroke-dasharray="4 4" fill="none"/>
+<text x="382" y="266" text-anchor="middle" font-size="24" font-weight="680" fill="#7b46a8" paint-order="stroke" stroke="#f7faf9" stroke-width="7">各一半  5</text>
+<circle cx="383.5" cy="281" r="7" fill="#7b46a8" stroke="#ffffff" stroke-width="2"/>
+<path d="M685 94L685 365" stroke="#c25b12" stroke-width="1.7" stroke-dasharray="4 4" fill="none"/>
+<text x="646" y="91" text-anchor="middle" font-size="24" font-weight="680" fill="#c25b12" paint-order="stroke" stroke="#f7faf9" stroke-width="7">16</text>
+<circle cx="685" cy="94" r="7" fill="#c25b12" stroke="#ffffff" stroke-width="2"/>
+</g>
+</svg>

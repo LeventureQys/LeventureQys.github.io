@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="515" viewBox="0 0 760 515" role="img" aria-labelledby="jump-title jump-desc">
+<title id="jump-title">仪器突然少报一米多，哪些估计跟着走了？</title>
+<desc id="jump-desc">5.917 秒，校正后的测量距离为 281 厘米，普通 KF 降到 379.02 厘米。跳过本次测量更新时的估计为 434.16 厘米。</desc>
+<g font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" stroke-linejoin="round" stroke-linecap="round" fill="#152f40">
+<rect x="1" y="1" width="758" height="513" rx="14" fill="#f7faf9" stroke="#d1dfe1" stroke-width="1.4" opacity="1"/>
+<circle cx="42" cy="36" r="7" fill="#c25b12" stroke="#ffffff" stroke-width="2"/>
+<text x="68" y="43" text-anchor="start" font-size="21" font-weight="620" fill="#c25b12">校正读数</text>
+<path d="M207 36L239 36" stroke="#152f40" stroke-width="3" stroke-dasharray="7 5" fill="none"/>
+<text x="248" y="43" text-anchor="start" font-size="21" font-weight="620" fill="#152f40">光学参考</text>
+<path d="M383 36L415 36" stroke="#7b46a8" stroke-width="4.5" fill="none"/>
+<text x="424" y="43" text-anchor="start" font-size="21" font-weight="620" fill="#7b46a8">普通 KF</text>
+<path d="M556 36L588 36" stroke="#02785e" stroke-width="4.5" fill="none"/>
+<text x="597" y="43" text-anchor="start" font-size="21" font-weight="620" fill="#02785e">KF 加门控</text>
+<text x="31" y="80" text-anchor="start" font-size="21" font-weight="560" fill="#526c7a">距离（厘米）</text>
+<rect x="301.86" y="109" width="26" height="316" rx="0" fill="#fae7d8"  opacity="1"/>
+<path d="M83 405L716 405" stroke="#d1dfe1" stroke-width="1.5" fill="none"/>
+<text x="70" y="412" text-anchor="end" font-size="20" font-weight="500" fill="#526c7a">280</text>
+<path d="M83 346.6L716 346.6" stroke="#d1dfe1" stroke-width="1.5" fill="none"/>
+<text x="70" y="353.6" text-anchor="end" font-size="20" font-weight="500" fill="#526c7a">320</text>
+<path d="M83 288.2L716 288.2" stroke="#d1dfe1" stroke-width="1.5" fill="none"/>
+<text x="70" y="295.2" text-anchor="end" font-size="20" font-weight="500" fill="#526c7a">360</text>
+<path d="M83 229.8L716 229.8" stroke="#d1dfe1" stroke-width="1.5" fill="none"/>
+<text x="70" y="236.8" text-anchor="end" font-size="20" font-weight="500" fill="#526c7a">400</text>
+<path d="M83 171.4L716 171.4" stroke="#d1dfe1" stroke-width="1.5" fill="none"/>
+<text x="70" y="178.4" text-anchor="end" font-size="20" font-weight="500" fill="#526c7a">440</text>
+<path d="M83 113L716 113" stroke="#d1dfe1" stroke-width="1.5" fill="none"/>
+<text x="70" y="120" text-anchor="end" font-size="20" font-weight="500" fill="#526c7a">480</text>
+<path d="M100 425L100 433" stroke="#526c7a" stroke-width="1.8" fill="none"/>
+<text x="100" y="458" text-anchor="middle" font-size="20" font-weight="500" fill="#526c7a">5.520</text>
+<path d="M314.86 425L314.86 433" stroke="#526c7a" stroke-width="1.8" fill="none"/>
+<text x="314.86" y="458" text-anchor="middle" font-size="20" font-weight="660" fill="#c25b12">5.917</text>
+<path d="M532.61 425L532.61 433" stroke="#526c7a" stroke-width="1.8" fill="none"/>
+<text x="532.61" y="458" text-anchor="middle" font-size="20" font-weight="500" fill="#526c7a">6.319</text>
+<path d="M695 425L695 433" stroke="#526c7a" stroke-width="1.8" fill="none"/>
+<text x="695" y="458" text-anchor="middle" font-size="20" font-weight="500" fill="#526c7a">6.620</text>
+<text x="717" y="495" text-anchor="end" font-size="20" font-weight="550" fill="#526c7a">实验计时（秒）</text>
+<path d="M100,216.48 154.08,205.83 208.29,198.07 262.19,188.46 314.86,260.43 370.39,231.74 424.47,211.12 478.55,191.71 532.61,171.29 586.76,153.22 640.78,141.06 695,128.52" fill="none" stroke="#7b46a8" stroke-width="4.1" opacity="1"/>
+<path d="M100,216.48 154.08,205.83 208.29,198.07 262.19,188.46 314.86,179.93 370.39,168.01 424.47,164.58 478.55,159.45 532.61,150.54 586.76,141.51 640.78,136.1 695,128.27" fill="none" stroke="#02785e" stroke-width="4.4" opacity="1"/>
+<path d="M100,211.62 154.08,203.61 208.29,195.99 262.19,188.25 314.86,180.07 370.39,171.45 424.47,163.38 478.55,155.5 532.61,147.75 586.76,139.28 640.78,130.9 695,122.6" fill="none" stroke="#152f40" stroke-width="2.5" stroke-dasharray="6 6" opacity="1"/>
+<circle cx="100" cy="216.66" r="5.4" fill="#c25b12" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="154.08" cy="200.6" r="5.4" fill="#c25b12" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="208.29" cy="199.14" r="5.4" fill="#c25b12" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="262.19" cy="186" r="5.4" fill="#c25b12" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="314.86" cy="403.54" r="5.4" fill="#c25b12" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="314.86" cy="260.43" r="4.6" fill="#7b46a8" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="370.39" cy="164.1" r="5.4" fill="#c25b12" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="370.39" cy="231.74" r="4.6" fill="#7b46a8" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="424.47" cy="172.86" r="5.4" fill="#c25b12" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="424.47" cy="211.12" r="4.6" fill="#7b46a8" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="478.55" cy="164.1" r="5.4" fill="#c25b12" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="478.55" cy="191.71" r="4.6" fill="#7b46a8" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="532.61" cy="148.04" r="5.4" fill="#c25b12" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="532.61" cy="171.29" r="4.6" fill="#7b46a8" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="586.76" cy="139.28" r="5.4" fill="#c25b12" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="586.76" cy="153.22" r="4.6" fill="#7b46a8" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="640.78" cy="140.74" r="5.4" fill="#c25b12" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="640.78" cy="141.06" r="4.6" fill="#7b46a8" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="695" cy="127.6" r="5.4" fill="#c25b12" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="695" cy="128.52" r="4.6" fill="#7b46a8" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="314.86" cy="403.54" r="8.2" fill="#c25b12" stroke="#ffffff" stroke-width="2"/>
+<circle cx="314.86" cy="260.43" r="8.2" fill="#7b46a8" stroke="#ffffff" stroke-width="2"/>
+<circle cx="314.86" cy="179.93" r="8.2" fill="#02785e" stroke="#ffffff" stroke-width="2"/>
+<path d="M314.86 166.93 v-37 h-40" fill="none" stroke="#02785e" stroke-width="2" opacity="1"/>
+<text x="266.86" y="147" text-anchor="end" font-size="24" font-weight="700" fill="#02785e" paint-order="stroke" stroke="#f7faf9" stroke-width="5">434.16</text>
+<path d="M314.86 272.43 v33 h61" fill="none" stroke="#7b46a8" stroke-width="2" opacity="1"/>
+<text x="385.86" y="312.43" text-anchor="start" font-size="24" font-weight="700" fill="#7b46a8" paint-order="stroke" stroke="#f7faf9" stroke-width="5">379.02</text>
+<text x="342.86" y="409" text-anchor="start" font-size="26" font-weight="700" fill="#c25b12" paint-order="stroke" stroke="#f7faf9" stroke-width="7">281</text>
+</g>
+</svg>
