@@ -1,65 +1,61 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="436" viewBox="0 0 760 436" role="img" aria-labelledby="drift-title drift-desc">
-<title id="drift-title">不看测量的五个间隔</title>
-<desc id="drift-desc">位置预测保持在 100 厘米。每个间隔加入 4 平方厘米的过程噪声方差，带子的半宽为相应标准差。</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="496" viewBox="0 0 760 496" role="img" aria-labelledby="drift-title drift-desc">
+<title id="drift-title">没有新测量，五秒后还能有多大把握？</title>
+<desc id="drift-desc">初始位置估计为 100 厘米，标准差为 4 厘米。每个 0.1 秒的独立意外位移给方差增加 4 平方厘米。5 秒后，位置预测没有改变，标准差已经增至 14.70 厘米。</desc>
 <g font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" stroke-linejoin="round" stroke-linecap="round" fill="#152f40">
-<rect x="1" y="1" width="758" height="434" rx="14" fill="#f7faf9" stroke="#d1dfe1" stroke-width="1.4" opacity="1"/>
-<text x="32" y="45" text-anchor="start" font-size="26" font-weight="690" fill="#152f40">遮住仪器，位置预测不变</text>
+<rect x="1" y="1" width="758" height="494" rx="14" fill="#f7faf9" stroke="#d1dfe1" stroke-width="1.4" opacity="1"/>
+<text x="32" y="45" text-anchor="start" font-size="26" font-weight="690" fill="#152f40">读数中断后，位置仍猜 100 厘米</text>
 <text x="726" y="45" text-anchor="end" font-size="20" font-weight="520" fill="#526c7a">位置（厘米）</text>
-<path d="M75 356L721 356" stroke="#d1dfe1" stroke-width="1.5" fill="none"/>
-<text x="62" y="363" text-anchor="end" font-size="20" font-weight="500" fill="#526c7a">94</text>
-<path d="M75 308L721 308" stroke="#d1dfe1" stroke-width="1.5" fill="none"/>
-<text x="62" y="315" text-anchor="end" font-size="20" font-weight="500" fill="#526c7a">96</text>
-<path d="M75 260L721 260" stroke="#d1dfe1" stroke-width="1.5" fill="none"/>
-<text x="62" y="267" text-anchor="end" font-size="20" font-weight="500" fill="#526c7a">98</text>
-<path d="M75 212L721 212" stroke="#d1dfe1" stroke-width="1.5" fill="none"/>
-<text x="62" y="219" text-anchor="end" font-size="20" font-weight="500" fill="#526c7a">100</text>
-<path d="M75 164L721 164" stroke="#d1dfe1" stroke-width="1.5" fill="none"/>
-<text x="62" y="171" text-anchor="end" font-size="20" font-weight="500" fill="#526c7a">102</text>
-<path d="M75 116L721 116" stroke="#d1dfe1" stroke-width="1.5" fill="none"/>
-<text x="62" y="123" text-anchor="end" font-size="20" font-weight="500" fill="#526c7a">104</text>
-<path d="M75 68L721 68" stroke="#d1dfe1" stroke-width="1.5" fill="none"/>
-<text x="62" y="75" text-anchor="end" font-size="20" font-weight="500" fill="#526c7a">106</text>
-<path d="M112,164 218,144.12 324,128.86 430,116 536,104.67 642,94.42 642,329.58 536,319.33 430,308 324,295.14 218,279.88 112,260Z" fill="#c9e3fb"  opacity="0.72"/>
-<path d="M112,164 218,144.12 324,128.86 430,116 536,104.67 642,94.42" fill="none" stroke="#1a66b0" stroke-width="2.5" opacity="1"/>
-<path d="M112,260 218,279.88 324,295.14 430,308 536,319.33 642,329.58" fill="none" stroke="#1a66b0" stroke-width="2.5" opacity="1"/>
-<path d="M112 164L112 260" stroke="#1a66b0" stroke-width="1.6" stroke-dasharray="4 6" fill="none"/>
-<circle cx="112" cy="164" r="4" fill="#1a66b0" />
-<circle cx="112" cy="260" r="4" fill="#1a66b0" />
-<text x="112" y="386" text-anchor="middle" font-size="20" font-weight="500" fill="#526c7a">0</text>
-<path d="M218 144.12L218 279.88" stroke="#1a66b0" stroke-width="1.6" stroke-dasharray="4 6" fill="none"/>
-<circle cx="218" cy="144.12" r="4" fill="#1a66b0" />
-<circle cx="218" cy="279.88" r="4" fill="#1a66b0" />
-<text x="218" y="386" text-anchor="middle" font-size="20" font-weight="500" fill="#526c7a">1</text>
-<path d="M324 128.86L324 295.14" stroke="#1a66b0" stroke-width="1.6" stroke-dasharray="4 6" fill="none"/>
-<circle cx="324" cy="128.86" r="4" fill="#1a66b0" />
-<circle cx="324" cy="295.14" r="4" fill="#1a66b0" />
-<text x="324" y="386" text-anchor="middle" font-size="20" font-weight="500" fill="#526c7a">2</text>
-<path d="M430 116L430 308" stroke="#1a66b0" stroke-width="1.6" stroke-dasharray="4 6" fill="none"/>
-<circle cx="430" cy="116" r="4" fill="#1a66b0" />
-<circle cx="430" cy="308" r="4" fill="#1a66b0" />
-<text x="430" y="386" text-anchor="middle" font-size="20" font-weight="500" fill="#526c7a">3</text>
-<path d="M536 104.67L536 319.33" stroke="#1a66b0" stroke-width="1.6" stroke-dasharray="4 6" fill="none"/>
-<circle cx="536" cy="104.67" r="4" fill="#1a66b0" />
-<circle cx="536" cy="319.33" r="4" fill="#1a66b0" />
-<text x="536" y="386" text-anchor="middle" font-size="20" font-weight="500" fill="#526c7a">4</text>
-<path d="M642 94.42L642 329.58" stroke="#1a66b0" stroke-width="1.6" stroke-dasharray="4 6" fill="none"/>
-<circle cx="642" cy="94.42" r="4" fill="#1a66b0" />
-<circle cx="642" cy="329.58" r="4" fill="#1a66b0" />
-<text x="642" y="386" text-anchor="middle" font-size="20" font-weight="500" fill="#526c7a">5</text>
-<path d="M76 212L721 212" stroke="#1a66b0" stroke-width="3.8" fill="none"/>
-<circle cx="112" cy="212" r="6" fill="#1a66b0" stroke="#ffffff" stroke-width="2"/>
-<circle cx="218" cy="212" r="6" fill="#1a66b0" stroke="#ffffff" stroke-width="2"/>
-<circle cx="324" cy="212" r="6" fill="#1a66b0" stroke="#ffffff" stroke-width="2"/>
-<circle cx="430" cy="212" r="6" fill="#1a66b0" stroke="#ffffff" stroke-width="2"/>
-<circle cx="536" cy="212" r="6" fill="#1a66b0" stroke="#ffffff" stroke-width="2"/>
-<circle cx="642" cy="212" r="6" fill="#1a66b0" stroke="#ffffff" stroke-width="2"/>
-<text x="374" y="193" text-anchor="middle" font-size="23" font-weight="650" fill="#1a66b0">预测 100</text>
-<text x="112" y="148" text-anchor="middle" font-size="23" font-weight="650" fill="#1a66b0">±2.00</text>
-<text x="642" y="81" text-anchor="middle" font-size="23" font-weight="650" fill="#1a66b0">±4.90</text>
-<text x="299" y="97" text-anchor="middle" font-size="20" font-weight="560" fill="#526c7a">一个标准差</text>
-<path d="M295 106L295 212" stroke="#526c7a" stroke-width="1.6" fill="none"/>
-<path d="M288 133L302 133" stroke="#526c7a" stroke-width="1.7" fill="none"/>
-<path d="M288 212L302 212" stroke="#526c7a" stroke-width="1.7" fill="none"/>
-<text x="719" y="420" text-anchor="end" font-size="19" font-weight="500" fill="#526c7a">经过的采样间隔数</text>
+<path d="M90,211.8 102.28,206.94 114.56,202.54 126.84,198.5 139.12,194.73 151.4,191.2 163.68,187.86 175.96,184.68 188.24,181.64 200.52,178.73 212.8,175.92 225.08,173.22 237.36,170.6 249.64,168.06 261.92,165.6 274.2,163.21 286.48,160.87 298.76,158.6 311.04,156.38 323.32,154.21 335.6,152.08 347.88,150 360.16,147.96 372.44,145.96 384.72,144 397,142.07 409.28,140.17 421.56,138.3 433.84,136.47 446.12,134.66 458.4,132.88 470.68,131.13 482.96,129.4 495.24,127.7 507.52,126.01 519.8,124.35 532.08,122.71 544.36,121.1 556.64,119.5 568.92,117.92 581.2,116.36 593.48,114.81 605.76,113.28 618.04,111.77 630.32,110.28 642.6,108.8 654.88,107.34 667.16,105.89 679.44,104.45 691.72,103.03 704,101.62 704,404.38 691.72,402.97 679.44,401.55 667.16,400.11 654.88,398.66 642.6,397.2 630.32,395.72 618.04,394.23 605.76,392.72 593.48,391.19 581.2,389.64 568.92,388.08 556.64,386.5 544.36,384.9 532.08,383.29 519.8,381.65 507.52,379.99 495.24,378.3 482.96,376.6 470.68,374.87 458.4,373.12 446.12,371.34 433.84,369.53 421.56,367.7 409.28,365.83 397,363.93 384.72,362 372.44,360.04 360.16,358.04 347.88,356 335.6,353.92 323.32,351.79 311.04,349.62 298.76,347.4 286.48,345.13 274.2,342.79 261.92,340.4 249.64,337.94 237.36,335.4 225.08,332.78 212.8,330.08 200.52,327.27 188.24,324.36 175.96,321.32 163.68,318.14 151.4,314.8 139.12,311.27 126.84,307.5 114.56,303.46 102.28,299.06 90,294.2Z" fill="#d8eaf9"  opacity="1"/>
+<path d="M84 407.5L710 407.5" stroke="#d1dfe1" stroke-width="1.4" fill="none"/>
+<text x="67" y="414.5" text-anchor="end" font-size="21" font-weight="500" fill="#526c7a">85</text>
+<path d="M84 356L710 356" stroke="#d1dfe1" stroke-width="1.4" fill="none"/>
+<text x="67" y="363" text-anchor="end" font-size="21" font-weight="500" fill="#526c7a">90</text>
+<path d="M84 304.5L710 304.5" stroke="#d1dfe1" stroke-width="1.4" fill="none"/>
+<text x="67" y="311.5" text-anchor="end" font-size="21" font-weight="500" fill="#526c7a">95</text>
+<path d="M84 253L710 253" stroke="#d1dfe1" stroke-width="1.4" fill="none"/>
+<text x="67" y="260" text-anchor="end" font-size="21" font-weight="650" fill="#1a66b0">100</text>
+<path d="M84 201.5L710 201.5" stroke="#d1dfe1" stroke-width="1.4" fill="none"/>
+<text x="67" y="208.5" text-anchor="end" font-size="21" font-weight="500" fill="#526c7a">105</text>
+<path d="M84 150L710 150" stroke="#d1dfe1" stroke-width="1.4" fill="none"/>
+<text x="67" y="157" text-anchor="end" font-size="21" font-weight="500" fill="#526c7a">110</text>
+<path d="M84 98.5L710 98.5" stroke="#d1dfe1" stroke-width="1.4" fill="none"/>
+<text x="67" y="105.5" text-anchor="end" font-size="21" font-weight="500" fill="#526c7a">115</text>
+<text x="90" y="444" text-anchor="middle" font-size="22" font-weight="500" fill="#526c7a">0</text>
+<path d="M212.8 99L212.8 407" stroke="#839da7" stroke-width="1.3" stroke-dasharray="4 8" fill="none"/>
+<text x="212.8" y="444" text-anchor="middle" font-size="22" font-weight="500" fill="#526c7a">1</text>
+<path d="M335.6 99L335.6 407" stroke="#839da7" stroke-width="1.3" stroke-dasharray="4 8" fill="none"/>
+<text x="335.6" y="444" text-anchor="middle" font-size="22" font-weight="500" fill="#526c7a">2</text>
+<path d="M458.4 99L458.4 407" stroke="#839da7" stroke-width="1.3" stroke-dasharray="4 8" fill="none"/>
+<text x="458.4" y="444" text-anchor="middle" font-size="22" font-weight="500" fill="#526c7a">3</text>
+<path d="M581.2 99L581.2 407" stroke="#839da7" stroke-width="1.3" stroke-dasharray="4 8" fill="none"/>
+<text x="581.2" y="444" text-anchor="middle" font-size="22" font-weight="500" fill="#526c7a">4</text>
+<text x="704" y="444" text-anchor="middle" font-size="22" font-weight="500" fill="#526c7a">5</text>
+<path d="M90 253L704 253" stroke="#1a66b0" stroke-width="3.5" fill="none"/>
+<path d="M90,211.8 102.28,206.94 114.56,202.54 126.84,198.5 139.12,194.73 151.4,191.2 163.68,187.86 175.96,184.68 188.24,181.64 200.52,178.73 212.8,175.92 225.08,173.22 237.36,170.6 249.64,168.06 261.92,165.6 274.2,163.21 286.48,160.87 298.76,158.6 311.04,156.38 323.32,154.21 335.6,152.08 347.88,150 360.16,147.96 372.44,145.96 384.72,144 397,142.07 409.28,140.17 421.56,138.3 433.84,136.47 446.12,134.66 458.4,132.88 470.68,131.13 482.96,129.4 495.24,127.7 507.52,126.01 519.8,124.35 532.08,122.71 544.36,121.1 556.64,119.5 568.92,117.92 581.2,116.36 593.48,114.81 605.76,113.28 618.04,111.77 630.32,110.28 642.6,108.8 654.88,107.34 667.16,105.89 679.44,104.45 691.72,103.03 704,101.62" fill="none" stroke="#1a66b0" stroke-width="2.6" opacity="1"/>
+<circle cx="90" cy="211.8" r="4.3" fill="#1a66b0" stroke="#ffffff" stroke-width="1.4"/>
+<circle cx="212.8" cy="175.92" r="4.3" fill="#1a66b0" stroke="#ffffff" stroke-width="1.4"/>
+<circle cx="335.6" cy="152.08" r="4.3" fill="#1a66b0" stroke="#ffffff" stroke-width="1.4"/>
+<circle cx="458.4" cy="132.88" r="4.3" fill="#1a66b0" stroke="#ffffff" stroke-width="1.4"/>
+<circle cx="581.2" cy="116.36" r="4.3" fill="#1a66b0" stroke="#ffffff" stroke-width="1.4"/>
+<circle cx="704" cy="101.62" r="4.3" fill="#1a66b0" stroke="#ffffff" stroke-width="1.4"/>
+<path d="M90,294.2 102.28,299.06 114.56,303.46 126.84,307.5 139.12,311.27 151.4,314.8 163.68,318.14 175.96,321.32 188.24,324.36 200.52,327.27 212.8,330.08 225.08,332.78 237.36,335.4 249.64,337.94 261.92,340.4 274.2,342.79 286.48,345.13 298.76,347.4 311.04,349.62 323.32,351.79 335.6,353.92 347.88,356 360.16,358.04 372.44,360.04 384.72,362 397,363.93 409.28,365.83 421.56,367.7 433.84,369.53 446.12,371.34 458.4,373.12 470.68,374.87 482.96,376.6 495.24,378.3 507.52,379.99 519.8,381.65 532.08,383.29 544.36,384.9 556.64,386.5 568.92,388.08 581.2,389.64 593.48,391.19 605.76,392.72 618.04,394.23 630.32,395.72 642.6,397.2 654.88,398.66 667.16,400.11 679.44,401.55 691.72,402.97 704,404.38" fill="none" stroke="#1a66b0" stroke-width="2.6" opacity="1"/>
+<circle cx="90" cy="294.2" r="4.3" fill="#1a66b0" stroke="#ffffff" stroke-width="1.4"/>
+<circle cx="212.8" cy="330.08" r="4.3" fill="#1a66b0" stroke="#ffffff" stroke-width="1.4"/>
+<circle cx="335.6" cy="353.92" r="4.3" fill="#1a66b0" stroke="#ffffff" stroke-width="1.4"/>
+<circle cx="458.4" cy="373.12" r="4.3" fill="#1a66b0" stroke="#ffffff" stroke-width="1.4"/>
+<circle cx="581.2" cy="389.64" r="4.3" fill="#1a66b0" stroke="#ffffff" stroke-width="1.4"/>
+<circle cx="704" cy="404.38" r="4.3" fill="#1a66b0" stroke="#ffffff" stroke-width="1.4"/>
+<path d="M90 211.8L90 253" stroke="#02785e" stroke-width="3.4" fill="none"/>
+<path d="M84 211.8L96 211.8" stroke="#02785e" stroke-width="3" fill="none"/>
+<path d="M84 253L96 253" stroke="#02785e" stroke-width="3" fill="none"/>
+<text x="105" y="239.4" text-anchor="start" font-size="22" font-weight="670" fill="#02785e" paint-order="stroke" stroke="#f7faf9" stroke-width="5">4.00 厘米</text>
+<path d="M704 101.62L704 253" stroke="#02785e" stroke-width="3.4" fill="none"/>
+<path d="M698 101.62L710 101.62" stroke="#02785e" stroke-width="3" fill="none"/>
+<path d="M698 253L710 253" stroke="#02785e" stroke-width="3" fill="none"/>
+<text x="688" y="184.31" text-anchor="end" font-size="22" font-weight="670" fill="#02785e" paint-order="stroke" stroke="#f7faf9" stroke-width="5">14.70 厘米</text>
+<text x="345" y="92" text-anchor="middle" font-size="22" font-weight="520" fill="#526c7a">蓝带半宽为一个标准差</text>
+<path d="M346,104 346,139 360.16,145.96" fill="none" stroke="#526c7a" stroke-width="1.8" opacity="1"/>
+<text x="403" y="242" text-anchor="middle" font-size="22" font-weight="660" fill="#1a66b0">预测位置</text>
+<text x="716" y="476" text-anchor="end" font-size="21" font-weight="500" fill="#526c7a">没收到测量的时间（秒）</text>
 </g>
 </svg>
