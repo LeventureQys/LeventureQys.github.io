@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="586" viewBox="0 0 760 586" role="img" aria-labelledby="motion-stop-title motion-stop-desc">
+<title id="motion-stop-title">估计速度，开车时跟得紧，停车时冲过头</title>
+<desc id="motion-stop-desc">每拍 0.1 秒，两种算法都把位置往读数的方向修正四成。小车从 100 厘米出发，每拍前进 10 厘米，第 11 拍到达 200 厘米后停下。此时只估位置的显示值落后 14.91 厘米，加上速度后只落后 1.39 厘米，但第 14 拍反而超出 10.06 厘米。</desc>
+<g font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" stroke-linejoin="round" stroke-linecap="round" fill="#162e3b">
+<rect x="1" y="1" width="758" height="584" rx="14" fill="#fafaf7" stroke="#dbdfdb" stroke-width="1.4"/>
+<text x="28" y="46" text-anchor="start" font-size="26" font-weight="680" fill="#162e3b">显示值 − 读数（厘米）</text>
+<path d="M365 38H407" fill="none" stroke="#04745b" stroke-width="4.5"/>
+<rect x="379.6" y="31.6" width="12.8" height="12.8" rx="1.6" fill="#04745b" stroke="#ffffff" stroke-width="1.7"/>
+<text x="418" y="46" text-anchor="start" font-size="24" font-weight="640" fill="#04745b">只估位置</text>
+<path d="M565 38H607" fill="none" stroke="#2363a0" stroke-width="4.5"/>
+<circle cx="586" cy="38" r="7" fill="#2363a0" stroke="#ffffff" stroke-width="1.7"/>
+<text x="618" y="46" text-anchor="start" font-size="24" font-weight="640" fill="#2363a0">加上速度</text>
+<rect x="372" y="73" width="357" height="426" rx="7" fill="#eff1f6"/>
+<text x="216" y="107" text-anchor="middle" font-size="24" font-weight="630" fill="#162e3b">每拍前进 10 厘米</text>
+<text x="550" y="107" text-anchor="middle" font-size="24" font-weight="630" fill="#162e3b">停车后保持在 200 厘米</text>
+<path d="M75 176H729" fill="none" stroke="#dbdfdb" stroke-width="1.5"/>
+<text x="62" y="184" text-anchor="end" font-size="22" font-weight="550" fill="#526c7a">+10</text>
+<path d="M75 236H729" fill="none" stroke="#dbdfdb" stroke-width="1.5"/>
+<text x="62" y="244" text-anchor="end" font-size="22" font-weight="550" fill="#526c7a">+5</text>
+<path d="M75 296H729" fill="none" stroke="#738995" stroke-width="2.8"/>
+<text x="62" y="304" text-anchor="end" font-size="22" font-weight="700" fill="#162e3b">0</text>
+<path d="M75 356H729" fill="none" stroke="#dbdfdb" stroke-width="1.5"/>
+<text x="62" y="364" text-anchor="end" font-size="22" font-weight="550" fill="#526c7a">−5</text>
+<path d="M75 416H729" fill="none" stroke="#dbdfdb" stroke-width="1.5"/>
+<text x="62" y="424" text-anchor="end" font-size="22" font-weight="550" fill="#526c7a">−10</text>
+<path d="M75 476H729" fill="none" stroke="#dbdfdb" stroke-width="1.5"/>
+<text x="62" y="484" text-anchor="end" font-size="22" font-weight="550" fill="#526c7a">−15</text>
+<path d="M372 77V499" fill="none" stroke="#97a7b0" stroke-width="1.8" stroke-dasharray="6 6"/>
+<path d="M92 500v6" fill="none" stroke="#97a7b0" stroke-width="1.6"/>
+<text x="92" y="532" text-anchor="middle" font-size="23" font-weight="550" fill="#526c7a">1</text>
+<path d="M176 500v6" fill="none" stroke="#97a7b0" stroke-width="1.6"/>
+<text x="176" y="532" text-anchor="middle" font-size="23" font-weight="550" fill="#526c7a">4</text>
+<path d="M260 500v6" fill="none" stroke="#97a7b0" stroke-width="1.6"/>
+<text x="260" y="532" text-anchor="middle" font-size="23" font-weight="550" fill="#526c7a">7</text>
+<path d="M372 500v6" fill="none" stroke="#97a7b0" stroke-width="1.6"/>
+<text x="372" y="532" text-anchor="middle" font-size="23" font-weight="700" fill="#162e3b">11</text>
+<path d="M456 500v6" fill="none" stroke="#97a7b0" stroke-width="1.6"/>
+<text x="456" y="532" text-anchor="middle" font-size="23" font-weight="700" fill="#162e3b">14</text>
+<path d="M540 500v6" fill="none" stroke="#97a7b0" stroke-width="1.6"/>
+<text x="540" y="532" text-anchor="middle" font-size="23" font-weight="550" fill="#526c7a">17</text>
+<path d="M624 500v6" fill="none" stroke="#97a7b0" stroke-width="1.6"/>
+<text x="624" y="532" text-anchor="middle" font-size="23" font-weight="550" fill="#526c7a">20</text>
+<path d="M708 500v6" fill="none" stroke="#97a7b0" stroke-width="1.6"/>
+<text x="708" y="532" text-anchor="middle" font-size="23" font-weight="550" fill="#526c7a">23</text>
+<text x="400" y="568" text-anchor="middle" font-size="22" font-weight="570" fill="#526c7a">第几拍（每拍 0.1 秒）</text>
+<path d="M310 226L365 302" fill="none" stroke="#2363a0" stroke-width="2"/>
+<path d="M466 166L478 151H490" fill="none" stroke="#2363a0" stroke-width="2"/>
+<path d="M388 470L453 446H466" fill="none" stroke="#04745b" stroke-width="2"/>
+<text x="240" y="216" text-anchor="middle" font-size="25" font-weight="680" fill="#2363a0" paint-order="stroke" stroke="#fafaf7" stroke-width="7">第 11 拍落后 1.39</text>
+<text x="501" y="157" text-anchor="start" font-size="25" font-weight="680" fill="#2363a0" paint-order="stroke" stroke="#eff1f6" stroke-width="7">第 14 拍超出 10.06</text>
+<text x="477" y="454" text-anchor="start" font-size="25" font-weight="680" fill="#04745b" paint-order="stroke" stroke="#eff1f6" stroke-width="7">第 11 拍落后 14.91</text>
+<path d="M92,296 120,368 148,411.2 176,437.12 204,452.67 232,462 260,467.6 288,470.96 316,472.98 344,474.19 372,474.91 400,403.35 428,360.41 456,334.64 484,319.19 512,309.91 540,304.35 568,301.01 596,299.01 624,297.8 652,297.08 680,296.65 708,296.39" fill="none" stroke="#04745b" stroke-width="4.5"/>
+<rect x="85" y="289" width="14" height="14" rx="1.6" fill="#04745b" stroke="#ffffff" stroke-width="1.7"/>
+<rect x="113" y="361" width="14" height="14" rx="1.6" fill="#04745b" stroke="#ffffff" stroke-width="1.7"/>
+<rect x="142.6" y="405.8" width="10.8" height="10.8" rx="1.6" fill="#04745b" stroke="#ffffff" stroke-width="1.7"/>
+<rect x="170.6" y="431.72" width="10.8" height="10.8" rx="1.6" fill="#04745b" stroke="#ffffff" stroke-width="1.7"/>
+<rect x="198.6" y="447.27" width="10.8" height="10.8" rx="1.6" fill="#04745b" stroke="#ffffff" stroke-width="1.7"/>
+<rect x="226.6" y="456.6" width="10.8" height="10.8" rx="1.6" fill="#04745b" stroke="#ffffff" stroke-width="1.7"/>
+<rect x="254.6" y="462.2" width="10.8" height="10.8" rx="1.6" fill="#04745b" stroke="#ffffff" stroke-width="1.7"/>
+<rect x="282.6" y="465.56" width="10.8" height="10.8" rx="1.6" fill="#04745b" stroke="#ffffff" stroke-width="1.7"/>
+<rect x="310.6" y="467.58" width="10.8" height="10.8" rx="1.6" fill="#04745b" stroke="#ffffff" stroke-width="1.7"/>
+<rect x="338.6" y="468.79" width="10.8" height="10.8" rx="1.6" fill="#04745b" stroke="#ffffff" stroke-width="1.7"/>
+<rect x="363.8" y="466.71" width="16.4" height="16.4" rx="1.6" fill="#04745b" stroke="#ffffff" stroke-width="1.7"/>
+<rect x="394.6" y="397.95" width="10.8" height="10.8" rx="1.6" fill="#04745b" stroke="#ffffff" stroke-width="1.7"/>
+<rect x="422.6" y="355.01" width="10.8" height="10.8" rx="1.6" fill="#04745b" stroke="#ffffff" stroke-width="1.7"/>
+<rect x="450.6" y="329.24" width="10.8" height="10.8" rx="1.6" fill="#04745b" stroke="#ffffff" stroke-width="1.7"/>
+<rect x="478.6" y="313.79" width="10.8" height="10.8" rx="1.6" fill="#04745b" stroke="#ffffff" stroke-width="1.7"/>
+<rect x="506.6" y="304.51" width="10.8" height="10.8" rx="1.6" fill="#04745b" stroke="#ffffff" stroke-width="1.7"/>
+<rect x="534.6" y="298.95" width="10.8" height="10.8" rx="1.6" fill="#04745b" stroke="#ffffff" stroke-width="1.7"/>
+<rect x="562.6" y="295.61" width="10.8" height="10.8" rx="1.6" fill="#04745b" stroke="#ffffff" stroke-width="1.7"/>
+<rect x="590.6" y="293.61" width="10.8" height="10.8" rx="1.6" fill="#04745b" stroke="#ffffff" stroke-width="1.7"/>
+<rect x="618.6" y="292.4" width="10.8" height="10.8" rx="1.6" fill="#04745b" stroke="#ffffff" stroke-width="1.7"/>
+<rect x="646.6" y="291.68" width="10.8" height="10.8" rx="1.6" fill="#04745b" stroke="#ffffff" stroke-width="1.7"/>
+<rect x="673" y="289.65" width="14" height="14" rx="1.6" fill="#04745b" stroke="#ffffff" stroke-width="1.7"/>
+<rect x="701" y="289.39" width="14" height="14" rx="1.6" fill="#04745b" stroke="#ffffff" stroke-width="1.7"/>
+<path d="M92,296 120,368 148,404 176,414.8 204,409.4 232,394.82 260,376.19 288,356.99 316,339.38 344,324.47 372,312.68 400,231.93 428,189.89 456,175.28 484,178.59 512,192.31 540,210.91 568,230.58 596,248.93 624,264.64 652,277.21 680,286.62 708,293.21" fill="none" stroke="#2363a0" stroke-width="4.5"/>
+<circle cx="92" cy="296" r="4" fill="#2363a0" stroke="#ffffff" stroke-width="1.7"/>
+<circle cx="120" cy="368" r="4" fill="#2363a0" stroke="#ffffff" stroke-width="1.7"/>
+<circle cx="148" cy="404" r="5.8" fill="#2363a0" stroke="#ffffff" stroke-width="1.7"/>
+<circle cx="176" cy="414.8" r="5.8" fill="#2363a0" stroke="#ffffff" stroke-width="1.7"/>
+<circle cx="204" cy="409.4" r="5.8" fill="#2363a0" stroke="#ffffff" stroke-width="1.7"/>
+<circle cx="232" cy="394.82" r="5.8" fill="#2363a0" stroke="#ffffff" stroke-width="1.7"/>
+<circle cx="260" cy="376.19" r="5.8" fill="#2363a0" stroke="#ffffff" stroke-width="1.7"/>
+<circle cx="288" cy="356.99" r="5.8" fill="#2363a0" stroke="#ffffff" stroke-width="1.7"/>
+<circle cx="316" cy="339.38" r="5.8" fill="#2363a0" stroke="#ffffff" stroke-width="1.7"/>
+<circle cx="344" cy="324.47" r="5.8" fill="#2363a0" stroke="#ffffff" stroke-width="1.7"/>
+<circle cx="372" cy="312.68" r="9.2" fill="#2363a0" stroke="#ffffff" stroke-width="1.7"/>
+<circle cx="400" cy="231.93" r="5.8" fill="#2363a0" stroke="#ffffff" stroke-width="1.7"/>
+<circle cx="428" cy="189.89" r="5.8" fill="#2363a0" stroke="#ffffff" stroke-width="1.7"/>
+<circle cx="456" cy="175.28" r="9.2" fill="#2363a0" stroke="#ffffff" stroke-width="1.7"/>
+<circle cx="484" cy="178.59" r="5.8" fill="#2363a0" stroke="#ffffff" stroke-width="1.7"/>
+<circle cx="512" cy="192.31" r="5.8" fill="#2363a0" stroke="#ffffff" stroke-width="1.7"/>
+<circle cx="540" cy="210.91" r="5.8" fill="#2363a0" stroke="#ffffff" stroke-width="1.7"/>
+<circle cx="568" cy="230.58" r="5.8" fill="#2363a0" stroke="#ffffff" stroke-width="1.7"/>
+<circle cx="596" cy="248.93" r="5.8" fill="#2363a0" stroke="#ffffff" stroke-width="1.7"/>
+<circle cx="624" cy="264.64" r="5.8" fill="#2363a0" stroke="#ffffff" stroke-width="1.7"/>
+<circle cx="652" cy="277.21" r="5.8" fill="#2363a0" stroke="#ffffff" stroke-width="1.7"/>
+<circle cx="680" cy="286.62" r="4" fill="#2363a0" stroke="#ffffff" stroke-width="1.7"/>
+<circle cx="708" cy="293.21" r="4" fill="#2363a0" stroke="#ffffff" stroke-width="1.7"/>
+</g>
+</svg>
