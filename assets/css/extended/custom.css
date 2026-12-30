@@ -91,6 +91,10 @@ h1, h2, h3, h4, h5, h6 {
   letter-spacing: -.047em;
   margin-right: auto;
 }
+.home-avatar {
+  border-radius: 50%;
+  border: 1px solid var(--border);
+}
 #menu {
   gap: clamp(20px, 2.5vw, 36px);
   margin: 0;
@@ -159,6 +163,7 @@ h1, h2, h3, h4, h5, h6 {
   .nav { padding-top: 10px; }
   .nav .wordmark { font-size: 1.36rem; gap: 6px; }
   .wordmark img { width: 27px; height: 27px; }
+  .wordmark .home-avatar { width: 40px; height: 40px; }
   #menu {
     order: 1;
     width: 100%;
@@ -174,5 +179,6 @@ h1, h2, h3, h4, h5, h6 {
 @media (max-width: 370px) {
   :root { --gap: 16px; }
   .nav .wordmark { font-size: 1.22rem; }
+  .wordmark .home-avatar { width: 32px; height: 32px; }
   .nav-actions a, .nav-actions button#theme-toggle { width: 33px; }
 }

@@ -1,7 +1,11 @@
 <header class="header">
   <nav class="nav" aria-label="主导航">
     <a class="wordmark" href="{{ site.Home.RelPermalink }}" accesskey="h">
+      {{ if .IsHome }}
+      <img class="home-avatar" src="{{ "img/home-avatar.webp" | relURL }}" alt="" width="52" height="52">
+      {{ else }}
       <img src="{{ "mark.svg" | relURL }}" alt="" width="34" height="34">
+      {{ end }}
       {{ site.Title }}
     </a>
     <ul id="menu">
