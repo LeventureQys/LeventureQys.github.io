@@ -28,8 +28,10 @@ params:
   ShowToc: true
   dateFormat: "2006年1月2日"
   assets:
-    favicon: mark.svg
-    safari_pinned_tab: mark.svg
+    favicon: img/home-avatar.webp
+    favicon16x16: favicon-16x16.png?v=2
+    favicon32x32: favicon-32x32.png?v=2
+    apple_touch_icon: apple-touch-icon.png?v=2
     theme_color: "#faf9f5"
     disableScrollBarStyle: true
   homeInfoParams:

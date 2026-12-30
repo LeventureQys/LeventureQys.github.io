@@ -6,9 +6,11 @@
 }
 .featured { margin-bottom: clamp(50px, 5.5vw, 86px); }
 .featured.illustrated { grid-template-columns: 1fr 1.04fr; gap: 6%; }
-.featured img {
+.feature-art img {
+  aspect-ratio: 5 / 4;
   width: 100%;
-  height: auto;
+  object-fit: cover;
+  object-position: center top;
   border-radius: 13px;
 }
 .feature-label, .story-meta, .reading-time, .feed-header, .feed-header a, .read-more {
@@ -193,7 +195,7 @@
 }
 @media (max-width: 760px) {
   .featured.illustrated { grid-template-columns: 1fr; gap: 24px; }
-  .featured img { grid-row: 1; max-height: 330px; object-fit: cover; }
+  .feature-art { grid-row: 1; }
   .featured h1 { margin: 12px 0; font-size: clamp(1.75rem, 6vw, 2.15rem); }
   .feature-copy { display: flow-root; }
   .read-more { display: none; }

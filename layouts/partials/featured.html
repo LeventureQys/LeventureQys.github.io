@@ -1,4 +1,12 @@
-<article class="featured{{ if .Params.featureImage }} illustrated{{ end }}">
+{{- $images := slice -}}
+{{- with .Params.featureImage -}}
+  {{- $images = slice (. | relURL) -}}
+{{- else -}}
+  {{- range resources.Match "images/featured/*.{jpg,jpeg,png,webp,avif}" -}}
+    {{- $images = $images | append .RelPermalink -}}
+  {{- end -}}
+{{- end -}}
+<article class="featured{{ if $images }} illustrated{{ end }}">
   <div class="feature-copy">
     <div class="feature-label">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 3 7 7-2 .5-5 4-.4 4L6 11l4-.5 4-5L14 3Zm-4 12-6.5 6.5"/></svg>
@@ -10,7 +18,25 @@
     {{- if not (.Param "hideMeta") }}<div class="story-meta">{{ partial "entry_meta.html" . }}</div>{{ end }}
     <span class="read-more" aria-hidden="true">阅读全文 <svg viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></span>
   </div>
-  {{- with .Params.featureImage }}
-  <img src="{{ . | relURL }}" width="1536" height="1024" alt="" fetchpriority="high">
+  {{- with $images }}
+  <div class="feature-art">
+    <script>
+      (() => {
+        const sources = {{ . }};
+        const image = new Image();
+        image.alt = "";
+        image.fetchPriority = "high";
+        function pickImage() {
+          image.src = sources[Math.floor(Math.random() * sources.length)];
+        }
+        pickImage();
+        document.currentScript.before(image);
+        window.addEventListener("pageshow", event => {
+          if (event.persisted) pickImage();
+        });
+      })();
+    </script>
+    <noscript><img src="{{ index . 0 }}" alt="" fetchpriority="high"></noscript>
+  </div>
   {{- end }}
 </article>
